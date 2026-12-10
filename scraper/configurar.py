@@ -13,6 +13,7 @@ import json
 import re
 import sys
 from datetime import date, timedelta
+from html import unescape
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -35,7 +36,8 @@ def nome_da_camara(texto):
 
 
 def eh_siscam(html):
-    return bool(re.search(r"SINO\s+Inform[áa]tica|/Documentos/Pesquisa|siscam", html, re.I))
+    # unescape: há câmaras (Limeira) em que o rodapé vem como "SINO Inform&#225;tica"
+    return bool(re.search(r"SINO\s+Inform[áa]tica|/Documentos/Pesquisa|siscam", unescape(html), re.I))
 
 
 def menu_siscam(html):

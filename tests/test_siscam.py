@@ -108,6 +108,7 @@ def test_autores_do_formulario_sao_so_vereadores():
 def test_configurar_detecta_siscam():
     home = html("home.html")
     assert eh_siscam(home)
+    assert eh_siscam('<a href="https://www.sinoinformatica.com.br">SINO Inform&#225;tica</a>')
     assert menu_siscam(home) == {"proposituras": (80, 8), "subdocumentos": (87, 8)}
     assert nome_da_camara("Câmara Municipal de Rio Claro - Consulta") == "Rio Claro"
     sub = ler_formulario(html("pesquisa_subdocumentos.html"))

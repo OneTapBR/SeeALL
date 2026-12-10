@@ -30,9 +30,13 @@ jobs:
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
     steps:
-      - uses: actions/checkout@v4
+      # ref: pega a ponta atual do branch. Sem isso, "Re-run" usa o commit da execução original,
+      # que já ficou para trás em relação ao commit de dados daquele dia, e o rebase entra em conflito.
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref }}
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: pip
@@ -67,7 +71,7 @@ jobs:
       # CLOUDFLARE_* estiverem configurados (é o caminho para repositório privado, ver docs/PUBLICAR.md).
       - id: pages
         if: ${{ !github.event.repository.private }}
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
 
       - name: Gerar números, páginas e cartões do site
         env:
@@ -81,18 +85,40 @@ jobs:
           git add dados site/index.html
           if ! git diff --cached --quiet; then
             git commit -m "Dados atualizados $(TZ=America/Sao_Paulo date +%d/%m/%Y)"
-            git pull --rebase --autostash
+            # Os dados são gerados pelo robô: se outro commit mexeu neles no meio do caminho,
+            # vale a coleta desta execução, que é a mais recente (-X theirs, no rebase, é o nosso commit).
+            git pull --rebase --autostash -X theirs
             git push
           fi
 
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         if: ${{ !github.event.repository.private }}
         with:
           path: site
 
+      # O deploy às vezes não enxerga o artefato recém-enviado ("Found 0 artifact(s)"):
+      # é atraso da API do GitHub. Espera e tenta de novo, até duas vezes.
       - id: deploy
         if: ${{ !github.event.repository.private }}
-        uses: actions/deploy-pages@v4
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+
+      - name: Esperar antes de tentar publicar de novo
+        if: ${{ !github.event.repository.private && steps.deploy.outcome == 'failure' }}
+        run: sleep 30
+
+      - id: deploy2
+        if: ${{ !github.event.repository.private && steps.deploy.outcome == 'failure' }}
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+
+      - name: Esperar antes da última tentativa
+        if: ${{ !github.event.repository.private && steps.deploy2.outcome == 'failure' }}
+        run: sleep 90
+
+      - id: deploy3
+        if: ${{ !github.event.repository.private && steps.deploy2.outcome == 'failure' }}
+        uses: actions/deploy-pages@v5
 
       - name: Publicar na Cloudflare Pages
         if: ${{ env.CLOUDFLARE_API_TOKEN != '' && vars.CLOUDFLARE_PROJECT != '' }}

@@ -102,6 +102,41 @@ def configurar_siscam(base, http, home):
     return {"sistema": "siscam", "codigos_tipos": tipos, "siscam": s}
 
 
+def eh_siscam2(html):
+    """Versão nova do SISCAM, embutida no site da câmara (/siscam/Documentos?GrupoId=…)."""
+    return bool(re.search(r"/siscam/Documentos(\?grupoId=|/Details\?id=)", unescape(html), re.I))
+
+
+def configurar_siscam2(raiz, http):
+    from fontes.siscam2 import Siscam2
+    base = f"{raiz}/siscam"
+    grupo, tipos, veto = None, {}, None
+    for g in range(1, 9):   # o grupo das proposituras é o que tem indicações/requerimentos/projetos
+        try:
+            soup = BeautifulSoup(http.html(f"{base}/Documentos", {"grupoId": g}), "lxml")
+        except Exception:
+            continue
+        sel = soup.find("select", attrs={"name": "TipoId"})
+        ops = [(o.get("value", ""), limpa(o.get_text())) for o in sel.find_all("option")] if sel else []
+        achados = {v: t for v, t in ops if v.isdigit() and familia(t) and familia(t) != "veto"}
+        if len(achados) > len(tipos):
+            grupo, tipos = g, achados
+            veto = next((int(v) for v, t in ops if v.isdigit() and re.search(r"^vetos?$", sem_acento(t))), None)
+    if not tipos:
+        raise SystemExit("é a versão nova do SISCAM, mas não achei o grupo das proposituras")
+    s = {"grupo": grupo}
+    if veto:
+        s["tipo_veto"] = veto
+    fonte = Siscam2({"url_base": base, "codigos_tipos": tipos, "siscam2": s}, http)
+    hoje = date.today()
+    cod = next(iter(tipos))
+    itens = fonte._paginas(int(cod), hoje - timedelta(days=90), hoje)
+    atuais = fonte.autores(todos=False)
+    print(f"  teste: {len(itens)} itens de '{tipos[cod]}' nos últimos 90 dias" + (f" (ex.: {itens[0]['titulo']})" if itens else ""))
+    print(f"  {len(atuais)} vereadores em exercício")
+    return {"sistema": "siscam2", "codigos_tipos": tipos, "siscam2": s, "url_base": base}
+
+
 def configurar_sapl(base, http):
     casa = (http.json(f"{base}/api/base/casalegislativa/").get("results") or [{}])[0]
     tipos = http.json(f"{base}/api/materia/tipomaterialegislativa/", {"page_size": 100}).get("results", [])
@@ -120,6 +155,12 @@ def detectar(url, http=None):
     p = urlsplit(url if "//" in url else "https://" + url)
     base = f"{p.scheme}://{p.netloc}"
     home = http.html(base + "/")
+    if eh_siscam2(home):   # antes do eh_siscam: a home também tem a palavra "siscam"
+        print(f"SISCAM (versão nova) detectado em {base}/siscam")
+        cfg = configurar_siscam2(base, http)
+        soup = BeautifulSoup(home, "lxml")
+        cfg["_nome"] = nome_da_camara(soup.title.get_text() if soup.title else "") or nome_da_camara(soup.get_text(" "))
+        return cfg
     if eh_siscam(home):
         print(f"SISCAM detectado em {base}")
         cfg = configurar_siscam(base, http, home)
@@ -157,8 +198,9 @@ def main(argv=None):
         "sistema": d["sistema"], "url_base": d["url_base"], "posse_inicial": "2025-01-01", "dominio": a.dominio,
         "codigos_tipos": d["codigos_tipos"],
     }
-    if "siscam" in d:
-        cfg["siscam"] = d["siscam"]
+    for chave in ("siscam", "siscam2"):
+        if chave in d:
+            cfg[chave] = d[chave]
     cfg.update({"mesclar_autores": {}, "prazo_resposta_dias": 30, "repositorio": ""})
     Path(a.saida).write_text(json.dumps(cfg, ensure_ascii=False, indent=2) + "\n", "utf-8")
     print(f"\n{a.saida} gravado:")

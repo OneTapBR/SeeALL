@@ -1,0 +1,2946 @@
+
+<!DOCTYPE html>
+<html lang="pt-br" class="h-100">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C&#xE2;mara Municipal de Cordeir&#xF3;polis</title>
+
+    <!-- CSS externos -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.6.0/css/all.min.css" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/select2-bootstrap-5-theme@1.3.0/dist/select2-bootstrap-5-theme.min.css" crossorigin="anonymous">
+    <link rel="stylesheet" href="/Sistema/lib/bootstrap-multiselect/dist/css/bootstrap-multiselect.css?v=7wOTKErIjtHqP73NP8dijSboMTL8Tmuoch4fGvpifZo" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@eonasdan/tempus-dominus@6.4.4/dist/css/tempus-dominus.min.css" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.css" />
+
+
+    <!-- Favicon -->
+    <link rel="icon" href="/images/favicon.ico" type="image/x-icon" />
+
+    
+
+    
+        <link href="/css/home.css" rel="stylesheet" />
+        <link href="/css/mobile.css" rel="stylesheet" />
+        <link href="/css/site-contrast.css" rel="stylesheet" />
+        <link rel="stylesheet" href="/Sistema/css/base.css?v=NzEq6HZYFLWzCgV42qUkZMPO-h4iOMknrqX8w-lDO8w" />
+        <link rel="stylesheet" href="/Sistema/css/site.css?v=BU8_s_Ob5hAe615JCSCnQGMhro_yRQNLcz-q_xL0PZY" />
+    
+
+    <link rel="stylesheet" href="/theme.css" />
+
+
+    
+    
+
+    <!-- JS externos -->
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/i18n/pt-BR.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/moment@2.30.1/moment.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@eonasdan/tempus-dominus@6.4.4/dist/js/tempus-dominus.min.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@eonasdan/tempus-dominus@6.4.4/dist/js/jQuery-provider.min.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/imask@7.6.1/dist/imask.min.js" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.umd.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script src="/js/acessibilidade-atalhos.js?v=llix-tFFytJyXl4t4r1Tmc8pM7M9i1Z3DFgrcNRoOAM"></script>
+
+    
+
+ 
+          
+</head>
+
+<body class="d-flex flex-column h-100 site-contrast" data-bs-theme="light">
+
+    <a href="#menu-principal" accesskey="1" class="visually-hidden visually-hidden-focusable position-absolute top-0 start-0">Ir para o menu</a>
+
+    <!-- BARRA MOBILE: ACESSIBILIDADE + INFORMAÇÕES -->
+    <div class="mobile-top-actions d-lg-none">
+        <button class="btn-mobile-action"
+                type="button"
+                onclick="toggleAcessibilidade()"
+                aria-label="Abrir opções de acessibilidade">
+            <i class="fa-solid fa-universal-access" aria-hidden="true"></i>
+            Acessibilidade
+        </button>
+
+        <button class="btn-mobile-action"
+                type="button"
+                onclick="toggleInfoSite()"
+                aria-label="Abrir informações do site">
+            <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+            Informações
+        </button>
+    </div>
+
+    <!-- INFORMAÇÕES DO SITE - MOBILE -->
+    <div class="info-site-mobile d-lg-none">
+        <div class="info-item">
+            <i class="fas fa-phone" aria-hidden="true"></i>
+            <span>(19) 3546 9090</span>
+        </div>
+
+        <div class="info-item">
+            <i class="fas fa-calendar" aria-hidden="true"></i>
+            <span>Cordeir&#xF3;polis, quinta-feira, 10 de dezembro de 2026</span>
+        </div>
+
+        <div class="info-links">
+            <a href="https://portal.conam.com.br/rhcamaracordeiropolis/login.php" target="_blank" rel="noopener" aria-label="Abrir o Holerite Web em nova aba">
+                <i class="fas fa-link" aria-hidden="true"></i>
+                <span>Holerite Web</span>
+            </a>
+
+            <a href="/Admin" target="_blank" rel="noopener" aria-label="Abrir Admin em nova aba">
+                <i class="fas fa-lock" aria-hidden="true"></i>
+                <span>&#xC1;rea Restrita</span>
+            </a>
+
+            <a href="https://webmail.sinoinformatica.com.br/" target="_blank" rel="noopener" aria-label="Abrir Webmail em nova aba">
+                <i class="fas fa-envelope" aria-hidden="true"></i>
+                <span>Webmail</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- Barra de Acessibilidade -->
+    <div class="row w-100 align-items-start acessibilidade-opcoes">
+        <nav class="navbar navbar-expand-lg p-2 barra-acessibilidade" aria-label="Barra de Acessibilidade">
+            <div class="container-xxl">
+                <div class="row w-100 align-items-center text-center">
+
+                    <div class="col-6 col-sm-4 col-md-2">
+                        <a accesskey="2" title="Ir para Conteúdo da página" class="nav-link text-white" href="#conteudo">
+                            <i class="fa-solid fa-file-alt" aria-hidden="true"></i>
+                            <span>Conteúdo</span>
+                            <span class="badge rounded-pill bg-light text-dark">2</span>
+                        </a>
+                    </div>
+
+                    <div class="col-6 col-sm-4 col-md-2">
+                        <a accesskey="3" title="Ir para Rodapé da página" class="nav-link text-white" href="#rodape">
+                            <i class="fa-solid fa-arrow-down" aria-hidden="true"></i>
+                            <span>Rodapé</span>
+                            <span class="badge rounded-pill bg-light text-dark">3</span>
+                        </a>
+                    </div>
+
+                    <!-- 3 botões em uma única coluna -->
+                    <div class="col-12 col-sm-6 col-md-3 d-flex justify-content-center gap-3">
+                        <a class="nav-link text-white fonte-control" href="javascript:void(0)" onclick="AumentarFonte()" aria-label="Aumentar fonte">
+                            <i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i> A+
+                        </a>
+
+                        <a class="nav-link text-white fonte-control" href="javascript:void(0)" onclick="DiminuirFonte()" aria-label="Diminuir fonte">
+                            <i class="fa-solid fa-magnifying-glass-minus" aria-hidden="true"></i> A-
+                        </a>
+
+                        <a class="nav-link text-white fonte-control" href="javascript:void(0)" onclick="ResetarFonte()" aria-label="Resetar fonte">
+                            <i class="fa-solid fa-font" aria-hidden="true"></i> A
+                        </a>
+                    </div>
+
+                    <div class="col-6 col-sm-4 col-md-2">
+                        <a class="nav-link text-white" accesskey="6" aria-label="Ativar alto contraste" href="/Acessibility?handler=AltoContraste">
+                            <i class="fa-solid fa-adjust" aria-hidden="true"></i>
+                            <span>Contraste</span>
+                            <span class="badge rounded-pill bg-light text-dark">6</span>
+                        </a>
+                    </div>
+
+                    <div class="col-6 col-sm-4 col-md-2">
+                        <a class="nav-link text-white" accesskey="7" aria-label="Abrir opções de acessibilidade" href="/Acessibility">
+                            <i class="fa-solid fa-universal-access" aria-hidden="true"></i>
+                            <span>Acessibilidade</span>
+                            <span class="badge rounded-pill bg-light text-dark">7</span>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </nav>
+    </div>
+
+
+
+    <!-- Header com logo, clima, redes sociais e pesquisa -->
+    <header class="border-bottom border-2 border-bottom-color-custom" style="background:#fff">
+
+        <div class="bg-dark header-estilo text-white py-2 informacoes-mob" role="contentinfo" aria-label="Informações de contato e links do site">
+            <div class="container d-flex flex-wrap justify-content-between align-items-center">
+
+                <div class="initial-links d-flex flex-wrap align-items-center mb-2 mb-md-0">
+                    <span class="initial-link me-3">
+                        <i class="fas fa-phone" aria-hidden="true"></i>
+                        <span>(19) 3546 9090</span>
+                    </span>
+                    <span class="initial-link">
+                        <i class="fas fa-calendar" aria-hidden="true"></i>
+                        <span>Cordeir&#xF3;polis, quinta-feira, 10 de dezembro de 2026</span>
+                    </span>
+                </div>
+
+                <div class="net-links d-flex flex-wrap align-items-center">
+                    <span class="net-link me-3">
+                        <a href="" target="_blank" class="text-white text-decoration-none" aria-label="Portal do Servidor, abre em nova aba">
+                            <i class="fas fa-link" aria-hidden="true"></i> <span>Portal do servidor</span>
+                        </a>
+                    </span>
+                    <span class="net-link me-3">
+                        <a href="/Admin" target="_blank" class="text-white text-decoration-none" aria-label="Administração, abre em nova aba">
+                            <i class="fas fa-lock" aria-hidden="true"></i> <span>&#xC1;rea Restrita</span>
+                        </a>
+                    </span>
+                    <span class="net-link">
+                        <a href="https://webmail.sinoinformatica.com.br/" target="_blank" class="text-white text-decoration-none" aria-label="Webmail, abre em nova aba">
+                            <i class="fas fa-envelope" aria-hidden="true"></i> <span>Webmail</span>
+                        </a>
+                    </span>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="container-xxl py-4" role="banner" aria-label="Cabeçalho principal com clima, logo e redes sociais">
+            <div class="row align-items-center">
+
+                <!-- Coluna Esquerda: Clima + Outubro Rosa -->
+                <div class="col-md-4 text-center text-md-start d-flex flex-column align-items-start">
+                    <div id="weather" class="d-flex align-items-center mb-2 d-none d-lg-block" role="region" aria-label="Previsão do tempo">
+                        <img id="weatherIcon"
+                             src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw=="
+                             alt="Ícone do tempo" 
+                            style="width:80px;">
+                        <div>
+                            <h3 id="tempValue" class="temp text-warning fw-bold mb-0">25°C</h3>
+                            <p id="conditionDescription" class="description text-secondary fw-bold small mb-0"></p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Coluna Central: Logo -->
+                <div class="col-md-4 d-flex justify-content-center align-items-center text-center">
+                    <a aria-label="Página inicial" href="/">
+                        <img src="/images/brasao-cidade.png" alt="Brasão" class="img-fluid" style="max-height:200px;">
+                    </a>
+                </div>
+
+                <!-- Coluna Direita: Redes sociais + Pesquisa -->
+                <div class="col-md-4 d-flex flex-column align-items-end text-center text-md-end">
+                    <!-- Redes sociais em círculos -->
+                    <ul class="list-inline mb-3 d-flex gap-2">
+                        <li class="list-inline-item">
+                            <a href="https://web.facebook.com/camaramunicipaldecordeiropolis/?_rdc=1&amp;_rdr" target="_blank" class="social-circle" aria-label="Facebook, abre em nova aba">
+                                <i class="fab fa-facebook fa-2x" aria-hidden="true"></i>
+                            </a>
+                        </li>
+                        <li class="list-inline-item">
+                            <a href="https://www.instagram.com/camaradecordeiropolis/" target="_blank" class="social-circle" aria-label="Instagram, abre em nova aba">
+                                <i class="fab fa-instagram fa-2x" aria-hidden="true"></i>
+                            </a>
+                        </li>
+                        <li class="list-inline-item">
+                            <a href="https://www.youtube.com/@camaracordeiropolis" target="_blank" class="social-circle" aria-label="YouTube, abre em nova aba">
+                                <i class="fab fa-youtube fa-2x" aria-hidden="true"></i>
+                            </a>
+                        </li>
+                    </ul>
+
+                    <!-- Barra de Pesquisa -->
+                    <form method="get" class="input-group" style="max-width:300px;" role="search" aria-label="Busca no site" action="">
+                        <input type="text" class="form-control search-form" name="pesquisa" placeholder="Pesquisar..." value="" aria-label="Campo de pesquisa" />
+                        <button class="btn btn-primary" type="submit" style="background-color: #96943E" aria-label="Pesquisar">
+                            <i class="fas fa-search" aria-hidden="true"></i>
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+
+       
+        <!-- Menu Offcanvas -->
+        <div class="offcanvas offcanvas-start text-white bg-primary" tabindex="-1" id="mobileMenu" role="navigation" aria-label="Menu principal mobile">
+            <div class="offcanvas-header">
+                <h5 class="offcanvas-title" id="mobileMenuLabel">Menu</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Fechar menu"></button>
+            </div>
+
+            <div class="offcanvas-body" role="menu" aria-label="Menu principal mobile">
+                <ul class="list-unstyled m-0 p-0">
+                            <li role="none">
+                                <a href="/" class="mobile-link" role="menuitem">P&#xE1;gina Inicial</a>
+                            </li>
+                            <li role="none">
+                                <button class="mobile-accordion-btn" type="button"
+                                        data-bs-toggle="collapse"
+                                        data-bs-target="#submenu_219"
+                                        aria-expanded="false"
+                                        aria-controls="submenu_219">
+                                    <span>A C&#xE2;mara</span>
+                                    <i class="fa-solid fa-chevron-down arrow-icon"></i>
+                                </button>
+
+                                <ul id="submenu_219" class="collapse list-unstyled" role="menu">
+                                        <li role="none">
+                                            <a href="/galerias" class="mobile-sublink" role="menuitem">Galeria de fotos</a>
+                                        </li>
+                                        <li role="none">
+                                            <a href="/vereadores?tab=mesa" class="mobile-sublink" role="menuitem">Mesa diretora</a>
+                                        </li>
+                                        <li role="none">
+                                            <a href="/Paginas/Details/398" class="mobile-sublink" role="menuitem">Hist&#xF3;ria da C&#xE2;mara</a>
+                                        </li>
+                                        <li role="none">
+                                            <a href="/vereadores?tab=vereadores" class="mobile-sublink" role="menuitem">Vereadores</a>
+                                        </li>
+                                        <li role="none">
+                                            <a href="/Paginas/Details/1" class="mobile-sublink" role="menuitem">Localiza&#xE7;&#xE3;o</a>
+                                        </li>
+                                        <li role="none">
+                                            <a href="/ContasPublicas" class="mobile-sublink" role="menuitem">Presta&#xE7;&#xE3;o de contas</a>
+                                        </li>
+                                        <li role="none">
+                                            <a href="/Paginas/Details/349" class="mobile-sublink" role="menuitem">Estrutura Funcional</a>
+                                        </li>
+                                        <li role="none">
+                                            <a href="/vereadores?tab=comissoes" class="mobile-sublink" role="menuitem">Comiss&#xF4;es</a>
+                                        </li>
+                                        <li role="none">
+                                            <a href="/Galerias/Details?id=415" class="mobile-sublink" role="menuitem">Galeria de presidentes</a>
+                                        </li>
+                                        <li role="none">
+                                            <a href="/legislaturas" class="mobile-sublink" role="menuitem">Legislatura</a>
+                                        </li>
+                                </ul>
+                            </li>
+                            <li role="none">
+                                <button class="mobile-accordion-btn" type="button"
+                                        data-bs-toggle="collapse"
+                                        data-bs-target="#submenu_207"
+                                        aria-expanded="false"
+                                        aria-controls="submenu_207">
+                                    <span>Consultas</span>
+                                    <i class="fa-solid fa-chevron-down arrow-icon"></i>
+                                </button>
+
+                                <ul id="submenu_207" class="collapse list-unstyled" role="menu">
+                                        <li role="none">
+                                            <a href="/siscam/Documentos?Pesquisa=Avancada&amp;ShowSearch=False&amp;GrupoId=1&amp;ItemsPerPage=10&amp;TipoId=26&amp;Numeracao=Documento&amp;NumeroSufixo=&amp;Ano=2025&amp;Data=&amp;Ementa=&amp;Observacoes=&amp;SituacaoId=&amp;TipoAutorId=&amp;AutorId=&amp;TipoIniciativaId=&amp;Ordenacao=3&amp;ItemsPerPage=15&amp;NoTexto=false" class="mobile-sublink" role="menuitem">Atas</a>
+                                        </li>
+                                        <li role="none">
+                                            <a href="/siscam/Documentos?grupoId=4" class="mobile-sublink" role="menuitem">Legisla&#xE7;&#xE3;o</a>
+                                        </li>
+                                        <li role="none">
+                                            <a href="/siscam/Documentos/Details?id=26615&amp;grupoId=4" class="mobile-sublink" role="menuitem">Lei de Parcelamento do Solo</a>
+                                        </li>
+                                        <li role="none">
+                                            <a href="/Siscam/Documentos/Details?id=26996&amp;grupoId=4" class="mobile-sublink" role="menuitem">Lei de zoneamento</a>
+                                        </li>
+                                        <li role="none">
+                                            <a href="https://camaracordeiropolis.sp.gov.br/Downloads/File?handler=Imagem&amp;id=1373" class="mobile-sublink" role="menuitem">Lei Org&#xE2;nica</a>
+                                        </li>
+                                        <li role="none">
+                                            <a href="https://leismunicipais.com.br/camara/sp/cordeiropolis" class="mobile-sublink" role="menuitem">Leis municipais</a>
+                                        </li>
+                                        <li role="none">
+                                            <a href="https://www.camaracordeiropolis.sp.gov.br/siscam/Documentos?Pesquisa=Avancada&amp;ShowSearch=False&amp;GrupoId=1&amp;ItemsPerPage=10&amp;TipoId=27&amp;Numeracao=Documento&amp;NumeroSufixo=&amp;Ano=&amp;Data=&amp;Ementa=&amp;Observacoes=&amp;SituacaoId=&amp;TipoAutorId=&amp;AutorId=&amp;TipoIniciativaId=&amp;Ordenacao=3&amp;ItemsPerPage=15&amp;NoTexto=false" class="mobile-sublink" role="menuitem">Pautas</a>
+                                        </li>
+                                        <li role="none">
+                                            <a href="/siscam/Documentos/Details?id=26994&amp;grupoId=4" class="mobile-sublink" role="menuitem">Plano diretor</a>
+                                        </li>
+                                        <li role="none">
+                                            <a href="/Siscam/Documentos/Details?handler=Arquivo&amp;id=121964" class="mobile-sublink" role="menuitem">Regimento interno</a>
+                                        </li>
+                                        <li role="none">
+                                            <a href="/siscam/Documentos?grupoId=3" class="mobile-sublink" role="menuitem">Proposituras</a>
+                                        </li>
+                                        <li role="none">
+                                            <a href="/Siscam/Reunioes?tipoId=1" class="mobile-sublink" role="menuitem">Sess&#xF5;es</a>
+                                        </li>
+                                        <li role="none">
+                                            <a href="/siscam/Documentos?Pesquisa=Avancada&amp;ShowSearch=False&amp;GrupoId=1&amp;ItemsPerPage=10&amp;TipoId=26&amp;Numeracao=Documento&amp;NumeroSufixo=&amp;Ano=2025&amp;Data=&amp;Ementa=&amp;Observacoes=&amp;SituacaoId=&amp;TipoAutorId=&amp;AutorId=&amp;TipoIniciativaId=&amp;Ordenacao=3&amp;ItemsPerPage=15&amp;NoTexto=false" class="mobile-sublink" role="menuitem">Documentos administrativos</a>
+                                        </li>
+                                </ul>
+                            </li>
+                            <li role="none">
+                                <button class="mobile-accordion-btn" type="button"
+                                        data-bs-toggle="collapse"
+                                        data-bs-target="#submenu_213"
+                                        aria-expanded="false"
+                                        aria-controls="submenu_213">
+                                    <span>Transpar&#xEA;ncia</span>
+                                    <i class="fa-solid fa-chevron-down arrow-icon"></i>
+                                </button>
+
+                                <ul id="submenu_213" class="collapse list-unstyled" role="menu">
+                                        <li role="none">
+                                            <a href="https://leideacesso.etransparencia.com.br/cordeiropolis.camara.sp/TDAPortalClient.aspx?417" class="mobile-sublink" role="menuitem">Transpar&#xEA;ncia</a>
+                                        </li>
+                                        <li role="none">
+                                            <a href="/Downloads/Anos?tipoId=273" class="mobile-sublink" role="menuitem">Concursos P&#xFA;blicos</a>
+                                        </li>
+                                        <li role="none">
+                                            <a href="/ContasPublicas/Anos?tipoId=2" class="mobile-sublink" role="menuitem">Controle interno</a>
+                                        </li>
+                                        <li role="none">
+                                            <a href="https://www.camaracordeiropolis.sp.gov.br/ContasPublicas/Anos?tipoId=13" class="mobile-sublink" role="menuitem">Relat&#xF3;rio de Obras</a>
+                                        </li>
+                                        <li role="none">
+                                            <a href="/Paginas/Details/340" class="mobile-sublink" role="menuitem">Perguntas Frequentes</a>
+                                        </li>
+                                        <li role="none">
+                                            <a href="https://camaracordeiropolis.controleviagens.sinoinformatica.com.br/ViagemConsulta" class="mobile-sublink" role="menuitem">Uso do carro</a>
+                                        </li>
+                                        <li role="none">
+                                            <a href="https://www.camaracordeiropolis.sp.gov.br/Paginas/Details/435" class="mobile-sublink" role="menuitem">LGPD</a>
+                                        </li>
+                                        <li role="none">
+                                            <a href="/Licitacao" class="mobile-sublink" role="menuitem">Licita&#xE7;&#xE3;o</a>
+                                        </li>
+                                        <li role="none">
+                                            <a href="https://transparencia.tce.sp.gov.br/municipio/cordeiropolis" class="mobile-sublink" role="menuitem"> Portal do Munic&#xED;pio -TCESP</a>
+                                        </li>
+                                        <li role="none">
+                                            <a href="https://pncp.gov.br/app/editais?q=C%C3%A2mara%20Municipal%20de%20Cordeir%C3%B3polis&amp;status=todos&amp;pagina=1" class="mobile-sublink" role="menuitem">Dispensa</a>
+                                        </li>
+                                        <li role="none">
+                                            <a href="https://pncp.gov.br/app/pca?pagina=1&amp;q=camara%20cordeiropolis&amp;status=vigente" class="mobile-sublink" role="menuitem">PCA</a>
+                                        </li>
+                                        <li role="none">
+                                            <a href="/ContasPublicas" class="mobile-sublink" role="menuitem">Contas Publicas</a>
+                                        </li>
+                                </ul>
+                            </li>
+                            <li role="none">
+                                <button class="mobile-accordion-btn" type="button"
+                                        data-bs-toggle="collapse"
+                                        data-bs-target="#submenu_217"
+                                        aria-expanded="false"
+                                        aria-controls="submenu_217">
+                                    <span>Servi&#xE7;os</span>
+                                    <i class="fa-solid fa-chevron-down arrow-icon"></i>
+                                </button>
+
+                                <ul id="submenu_217" class="collapse list-unstyled" role="menu">
+                                        <li role="none">
+                                            <a href="/Mapa" class="mobile-sublink" role="menuitem">Mapa do site</a>
+                                        </li>
+                                        <li role="none">
+                                            <a href="http://201.77.124.208:8079/Sino.Workflow/Home/Login" class="mobile-sublink" role="menuitem">Sino.Siave</a>
+                                        </li>
+                                        <li role="none">
+                                            <a href="http://201.77.124.208:8079/Sino.Workflow/Home/Login" class="mobile-sublink" role="menuitem">Sino.Workflow</a>
+                                        </li>
+                                </ul>
+                            </li>
+                            <li role="none">
+                                <button class="mobile-accordion-btn" type="button"
+                                        data-bs-toggle="collapse"
+                                        data-bs-target="#submenu_285"
+                                        aria-expanded="false"
+                                        aria-controls="submenu_285">
+                                    <span>&#xC1;rea Restrita</span>
+                                    <i class="fa-solid fa-chevron-down arrow-icon"></i>
+                                </button>
+
+                                <ul id="submenu_285" class="collapse list-unstyled" role="menu">
+                                        <li role="none">
+                                            <a href="https://portal.conam.com.br/rhcamaracordeiropolis/login.php" class="mobile-sublink" role="menuitem">Holerite web</a>
+                                        </li>
+                                        <li role="none">
+                                            <a href="/admin" class="mobile-sublink" role="menuitem">Painel administrativo</a>
+                                        </li>
+                                        <li role="none">
+                                            <a href="https://webmail.camaracordeiropolis.sp.gov.br/" class="mobile-sublink" role="menuitem">Webmail</a>
+                                        </li>
+                                </ul>
+                            </li>
+                            <li role="none">
+                                <a href="/protocologeral" class="mobile-link" role="menuitem">Protocolos</a>
+                            </li>
+                            <li role="none">
+                                <a href="/Faleconosco" class="mobile-link" role="menuitem">Fale conosco</a>
+                            </li>
+                            <li role="none">
+                                <a href="/Ouvidoria" class="mobile-link" role="menuitem">Ouvidoria</a>
+                            </li>
+                            <li role="none">
+                                <a href="/Esic" class="mobile-link" role="menuitem">e-SIC</a>
+                            </li>
+                </ul>
+            </div>
+        </div>
+
+
+
+        <!-- Navbar principal -->
+        <div class="navbar-nav-container">
+
+            <nav id="menu-principal" class="navbar navbar-expand-lg navbar-dark" role="menubar" aria-label="Menu principal">
+                <div class="container">
+                    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" style="background: gray !important">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse justify-content-center">
+                        <ul class="navbar-nav">
+                                    <li class="nav-item" role="none">
+                                        <a class="nav-link" href="/" role="menuitem">
+                                            <i class="fa fa-home"></i> P&#xE1;gina Inicial
+                                        </a>
+                                    </li>
+                                    <li class="nav-item dropdown" role="none">
+                                        <a class="nav-link dropdown-toggle" href="#" id="dropdown_219"
+                                           role="menuitem" data-bs-toggle="dropdown" aria-expanded="false"
+                                           aria-label="Abrir submenu A C&#xE2;mara">
+                                            A C&#xE2;mara
+                                        </a>
+                                        <ul class="dropdown-menu dropdown-menu-site" aria-labelledby="dropdown_219" role="menu">
+                                                <li role="none">
+                                                    <a class="dropdown-item" href="/galerias" role="menuitem">
+                                                        Galeria de fotos
+                                                    </a>
+                                                </li>
+                                                <li role="none">
+                                                    <a class="dropdown-item" href="/vereadores?tab=mesa" role="menuitem">
+                                                        Mesa diretora
+                                                    </a>
+                                                </li>
+                                                <li role="none">
+                                                    <a class="dropdown-item" href="/Paginas/Details/398" role="menuitem">
+                                                        Hist&#xF3;ria da C&#xE2;mara
+                                                    </a>
+                                                </li>
+                                                <li role="none">
+                                                    <a class="dropdown-item" href="/vereadores?tab=vereadores" role="menuitem">
+                                                        Vereadores
+                                                    </a>
+                                                </li>
+                                                <li role="none">
+                                                    <a class="dropdown-item" href="/Paginas/Details/1" role="menuitem">
+                                                        Localiza&#xE7;&#xE3;o
+                                                    </a>
+                                                </li>
+                                                <li role="none">
+                                                    <a class="dropdown-item" href="/ContasPublicas" role="menuitem">
+                                                        Presta&#xE7;&#xE3;o de contas
+                                                    </a>
+                                                </li>
+                                                <li role="none">
+                                                    <a class="dropdown-item" href="/Paginas/Details/349" role="menuitem">
+                                                        Estrutura Funcional
+                                                    </a>
+                                                </li>
+                                                <li role="none">
+                                                    <a class="dropdown-item" href="/vereadores?tab=comissoes" role="menuitem">
+                                                        Comiss&#xF4;es
+                                                    </a>
+                                                </li>
+                                                <li role="none">
+                                                    <a class="dropdown-item" href="/Galerias/Details?id=415" role="menuitem">
+                                                        Galeria de presidentes
+                                                    </a>
+                                                </li>
+                                                <li role="none">
+                                                    <a class="dropdown-item" href="/legislaturas" role="menuitem">
+                                                        Legislatura
+                                                    </a>
+                                                </li>
+                                        </ul>
+                                    </li>
+                                    <li class="nav-item dropdown" role="none">
+                                        <a class="nav-link dropdown-toggle" href="#" id="dropdown_207"
+                                           role="menuitem" data-bs-toggle="dropdown" aria-expanded="false"
+                                           aria-label="Abrir submenu Consultas">
+                                            Consultas
+                                        </a>
+                                        <ul class="dropdown-menu dropdown-menu-site" aria-labelledby="dropdown_207" role="menu">
+                                                <li role="none">
+                                                    <a class="dropdown-item" href="/siscam/Documentos?Pesquisa=Avancada&amp;ShowSearch=False&amp;GrupoId=1&amp;ItemsPerPage=10&amp;TipoId=26&amp;Numeracao=Documento&amp;NumeroSufixo=&amp;Ano=2025&amp;Data=&amp;Ementa=&amp;Observacoes=&amp;SituacaoId=&amp;TipoAutorId=&amp;AutorId=&amp;TipoIniciativaId=&amp;Ordenacao=3&amp;ItemsPerPage=15&amp;NoTexto=false" role="menuitem">
+                                                        Atas
+                                                    </a>
+                                                </li>
+                                                <li role="none">
+                                                    <a class="dropdown-item" href="/siscam/Documentos?grupoId=4" role="menuitem">
+                                                        Legisla&#xE7;&#xE3;o
+                                                    </a>
+                                                </li>
+                                                <li role="none">
+                                                    <a class="dropdown-item" href="/siscam/Documentos/Details?id=26615&amp;grupoId=4" role="menuitem">
+                                                        Lei de Parcelamento do Solo
+                                                    </a>
+                                                </li>
+                                                <li role="none">
+                                                    <a class="dropdown-item" href="/Siscam/Documentos/Details?id=26996&amp;grupoId=4" role="menuitem">
+                                                        Lei de zoneamento
+                                                    </a>
+                                                </li>
+                                                <li role="none">
+                                                    <a class="dropdown-item" href="https://camaracordeiropolis.sp.gov.br/Downloads/File?handler=Imagem&amp;id=1373" role="menuitem">
+                                                        Lei Org&#xE2;nica
+                                                    </a>
+                                                </li>
+                                                <li role="none">
+                                                    <a class="dropdown-item" href="https://leismunicipais.com.br/camara/sp/cordeiropolis" role="menuitem">
+                                                        Leis municipais
+                                                    </a>
+                                                </li>
+                                                <li role="none">
+                                                    <a class="dropdown-item" href="https://www.camaracordeiropolis.sp.gov.br/siscam/Documentos?Pesquisa=Avancada&amp;ShowSearch=False&amp;GrupoId=1&amp;ItemsPerPage=10&amp;TipoId=27&amp;Numeracao=Documento&amp;NumeroSufixo=&amp;Ano=&amp;Data=&amp;Ementa=&amp;Observacoes=&amp;SituacaoId=&amp;TipoAutorId=&amp;AutorId=&amp;TipoIniciativaId=&amp;Ordenacao=3&amp;ItemsPerPage=15&amp;NoTexto=false" role="menuitem">
+                                                        Pautas
+                                                    </a>
+                                                </li>
+                                                <li role="none">
+                                                    <a class="dropdown-item" href="/siscam/Documentos/Details?id=26994&amp;grupoId=4" role="menuitem">
+                                                        Plano diretor
+                                                    </a>
+                                                </li>
+                                                <li role="none">
+                                                    <a class="dropdown-item" href="/Siscam/Documentos/Details?handler=Arquivo&amp;id=121964" role="menuitem">
+                                                        Regimento interno
+                                                    </a>
+                                                </li>
+                                                <li role="none">
+                                                    <a class="dropdown-item" href="/siscam/Documentos?grupoId=3" role="menuitem">
+                                                        Proposituras
+                                                    </a>
+                                                </li>
+                                                <li role="none">
+                                                    <a class="dropdown-item" href="/Siscam/Reunioes?tipoId=1" role="menuitem">
+                                                        Sess&#xF5;es
+                                                    </a>
+                                                </li>
+                                                <li role="none">
+                                                    <a class="dropdown-item" href="/siscam/Documentos?Pesquisa=Avancada&amp;ShowSearch=False&amp;GrupoId=1&amp;ItemsPerPage=10&amp;TipoId=26&amp;Numeracao=Documento&amp;NumeroSufixo=&amp;Ano=2025&amp;Data=&amp;Ementa=&amp;Observacoes=&amp;SituacaoId=&amp;TipoAutorId=&amp;AutorId=&amp;TipoIniciativaId=&amp;Ordenacao=3&amp;ItemsPerPage=15&amp;NoTexto=false" role="menuitem">
+                                                        Documentos administrativos
+                                                    </a>
+                                                </li>
+                                        </ul>
+                                    </li>
+                                    <li class="nav-item dropdown" role="none">
+                                        <a class="nav-link dropdown-toggle" href="#" id="dropdown_213"
+                                           role="menuitem" data-bs-toggle="dropdown" aria-expanded="false"
+                                           aria-label="Abrir submenu Transpar&#xEA;ncia">
+                                            Transpar&#xEA;ncia
+                                        </a>
+                                        <ul class="dropdown-menu dropdown-menu-site" aria-labelledby="dropdown_213" role="menu">
+                                                <li role="none">
+                                                    <a class="dropdown-item" href="https://leideacesso.etransparencia.com.br/cordeiropolis.camara.sp/TDAPortalClient.aspx?417" role="menuitem">
+                                                        Transpar&#xEA;ncia
+                                                    </a>
+                                                </li>
+                                                <li role="none">
+                                                    <a class="dropdown-item" href="/Downloads/Anos?tipoId=273" role="menuitem">
+                                                        Concursos P&#xFA;blicos
+                                                    </a>
+                                                </li>
+                                                <li role="none">
+                                                    <a class="dropdown-item" href="/ContasPublicas/Anos?tipoId=2" role="menuitem">
+                                                        Controle interno
+                                                    </a>
+                                                </li>
+                                                <li role="none">
+                                                    <a class="dropdown-item" href="https://www.camaracordeiropolis.sp.gov.br/ContasPublicas/Anos?tipoId=13" role="menuitem">
+                                                        Relat&#xF3;rio de Obras
+                                                    </a>
+                                                </li>
+                                                <li role="none">
+                                                    <a class="dropdown-item" href="/Paginas/Details/340" role="menuitem">
+                                                        Perguntas Frequentes
+                                                    </a>
+                                                </li>
+                                                <li role="none">
+                                                    <a class="dropdown-item" href="https://camaracordeiropolis.controleviagens.sinoinformatica.com.br/ViagemConsulta" role="menuitem">
+                                                        Uso do carro
+                                                    </a>
+                                                </li>
+                                                <li role="none">
+                                                    <a class="dropdown-item" href="https://www.camaracordeiropolis.sp.gov.br/Paginas/Details/435" role="menuitem">
+                                                        LGPD
+                                                    </a>
+                                                </li>
+                                                <li role="none">
+                                                    <a class="dropdown-item" href="/Licitacao" role="menuitem">
+                                                        Licita&#xE7;&#xE3;o
+                                                    </a>
+                                                </li>
+                                                <li role="none">
+                                                    <a class="dropdown-item" href="https://transparencia.tce.sp.gov.br/municipio/cordeiropolis" role="menuitem">
+                                                         Portal do Munic&#xED;pio -TCESP
+                                                    </a>
+                                                </li>
+                                                <li role="none">
+                                                    <a class="dropdown-item" href="https://pncp.gov.br/app/editais?q=C%C3%A2mara%20Municipal%20de%20Cordeir%C3%B3polis&amp;status=todos&amp;pagina=1" role="menuitem">
+                                                        Dispensa
+                                                    </a>
+                                                </li>
+                                                <li role="none">
+                                                    <a class="dropdown-item" href="https://pncp.gov.br/app/pca?pagina=1&amp;q=camara%20cordeiropolis&amp;status=vigente" role="menuitem">
+                                                        PCA
+                                                    </a>
+                                                </li>
+                                                <li role="none">
+                                                    <a class="dropdown-item" href="/ContasPublicas" role="menuitem">
+                                                        Contas Publicas
+                                                    </a>
+                                                </li>
+                                        </ul>
+                                    </li>
+                                    <li class="nav-item dropdown" role="none">
+                                        <a class="nav-link dropdown-toggle" href="#" id="dropdown_217"
+                                           role="menuitem" data-bs-toggle="dropdown" aria-expanded="false"
+                                           aria-label="Abrir submenu Servi&#xE7;os">
+                                            Servi&#xE7;os
+                                        </a>
+                                        <ul class="dropdown-menu dropdown-menu-site" aria-labelledby="dropdown_217" role="menu">
+                                                <li role="none">
+                                                    <a class="dropdown-item" href="/Mapa" role="menuitem">
+                                                        Mapa do site
+                                                    </a>
+                                                </li>
+                                                <li role="none">
+                                                    <a class="dropdown-item" href="http://201.77.124.208:8079/Sino.Workflow/Home/Login" role="menuitem">
+                                                        Sino.Siave
+                                                    </a>
+                                                </li>
+                                                <li role="none">
+                                                    <a class="dropdown-item" href="http://201.77.124.208:8079/Sino.Workflow/Home/Login" role="menuitem">
+                                                        Sino.Workflow
+                                                    </a>
+                                                </li>
+                                        </ul>
+                                    </li>
+                                    <li class="nav-item dropdown" role="none">
+                                        <a class="nav-link dropdown-toggle" href="#" id="dropdown_285"
+                                           role="menuitem" data-bs-toggle="dropdown" aria-expanded="false"
+                                           aria-label="Abrir submenu &#xC1;rea Restrita">
+                                            &#xC1;rea Restrita
+                                        </a>
+                                        <ul class="dropdown-menu dropdown-menu-site" aria-labelledby="dropdown_285" role="menu">
+                                                <li role="none">
+                                                    <a class="dropdown-item" href="https://portal.conam.com.br/rhcamaracordeiropolis/login.php" role="menuitem">
+                                                        Holerite web
+                                                    </a>
+                                                </li>
+                                                <li role="none">
+                                                    <a class="dropdown-item" href="/admin" role="menuitem">
+                                                        Painel administrativo
+                                                    </a>
+                                                </li>
+                                                <li role="none">
+                                                    <a class="dropdown-item" href="https://webmail.camaracordeiropolis.sp.gov.br/" role="menuitem">
+                                                        Webmail
+                                                    </a>
+                                                </li>
+                                        </ul>
+                                    </li>
+                                    <li class="nav-item" role="none">
+                                        <a class="nav-link" href="/protocologeral" role="menuitem">
+                                            <i></i> Protocolos
+                                        </a>
+                                    </li>
+                                    <li class="nav-item" role="none">
+                                        <a class="nav-link" href="/Faleconosco" role="menuitem">
+                                            <i></i> Fale conosco
+                                        </a>
+                                    </li>
+                                    <li class="nav-item" role="none">
+                                        <a class="nav-link" href="/Ouvidoria" role="menuitem">
+                                            <i class="Ouvidoria"></i> Ouvidoria
+                                        </a>
+                                    </li>
+                                    <li class="nav-item" role="none">
+                                        <a class="nav-link" href="/Esic" role="menuitem">
+                                            <i class="Esic"></i> e-SIC
+                                        </a>
+                                    </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+
+        </div>
+
+    </header>
+
+    <main id="conteudo" class="main-content flex-grow-1">
+        <div class="container-xxl siscam" style="margin:; background-color:white;">
+            
+<h3>Proposituras</h3>
+
+
+
+<div id="documento-search" class="collapse d-print-none">
+	<ul class="nav nav-tabs">
+		<li class="nav-item">
+			<button data-bs-toggle="tab" data-bs-target="#pesquisa-simples" type="button" role="tab" aria-controls="home-tab-pane" aria-selected="true" class="nav-link">Pesquisa simples</button>
+		</li>
+		<li class="nav-item">
+			<button data-bs-toggle="tab" data-bs-target="#pesquisa-textual" type="button" role="tab" aria-controls="home-tab-pane" aria-selected="true" class="nav-link">Pesquisa textual</button>
+		</li>
+		<li class="nav-item">
+			<button data-bs-toggle="tab" data-bs-target="#pesquisa-avancada" type="button" role="tab" aria-controls="home-tab-pane" aria-selected="true" class="nav-link active">Pesquisa avançada</button>
+		</li>
+		<li class="nav-item dropdown">
+			<a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="javascript: void(0);" role="button" aria-expanded="false">Outra opções</a>
+			<ul class="dropdown-menu">
+				<li><a class="dropdown-item" href="/Siscam/Documentos/Classificacoes?grupoId=3">Índice por classificação</a></li>
+			</ul>
+		</li>
+	</ul>
+
+	<div class="tab-content">
+		<div id="pesquisa-simples" class="tab-pane fade">
+			<form method="get">
+				<input type="hidden" value="Simples" id="Pesquisa" name="Pesquisa" />
+				<input type="hidden" value="False" data-val="true" data-val-required="The ShowSearch field is required." id="ShowSearch" name="ShowSearch" />
+				<input type="hidden" data-val="true" data-val-required="The GrupoId field is required." id="GrupoId" name="GrupoId" value="3" />
+
+				<div class="row align-items-start">
+					<div class="col-md-3 mb-2">
+						<label for="Simples-TipoId" class="form-label">Tipo</label>
+						<select id="Simples-TipoId" multiple class="form-select form-multiselect ajax-handler" data-multiselect-selectall="true" data-ajax-handler-subtipos="#Simples-SubtipoId" data-ajax-handler-subtipos-fields-tipoId="#Simples-TipoId" data-val="true" data-val-required="O campo &#x27;Tipo&#x27; &#xE9; obrigat&#xF3;rio." name="TipoId"><option selected="selected" value="40">Indica&#xE7;&#xF5;es</option>
+<option value="41">Mo&#xE7;&#xF5;es</option>
+<option value="36">Projetos de Decreto Legislativo</option>
+<option value="34">Projetos de Lei</option>
+<option value="33">Projetos de Lei Complementar</option>
+<option value="37">Projetos de Resolu&#xE7;&#xE3;o</option>
+<option value="38">Proposta de Emenda &#xE0; Lei Org&#xE2;nica</option>
+<option value="39">Requerimentos</option>
+<option value="31">Vetos</option>
+</select>
+					</div>
+					<div class="col-md mb-2">
+						<label for="Simples-SubtipoId" class="form-label">Subtipo</label>
+						<select id="Simples-SubtipoId" class="form-select form-select2" data-ajax-handler-empty="" name="SubtipoId">
+							<option value="">&nbsp;</option>
+						</select>
+					</div>
+					<div class="col-md mb-2">
+						<label for="Simples-NumeroSufixo" class="form-label">N&#xFA;mero</label>
+						<input id="Simples-NumeroSufixo" class="form-control form-number-suffix-adv" type="text" name="NumeroSufixo" value="" />
+					</div>
+					<div class="col-md mb-2">
+						<label for="Simples-Ano" class="form-label">Ano</label>
+						<input id="Simples-Ano" class="form-control" type="text" name="Ano" value="2025" />
+					</div>
+					<div class="col-md-2 mb-2 mt-md-4 pt-md-2">
+						<button type="submit" class="form-control btn btn-primary"><span class="fa fa-search" aria-hidden="true"></span> Pesquisar</button>
+					</div>
+				</div>
+			</form>
+		</div>
+
+		<div id="pesquisa-textual" class="tab-pane fade">
+			<form method="get">
+				<input type="hidden" value="Textual" id="Pesquisa" name="Pesquisa" />
+				<input type="hidden" value="False" data-val="true" data-val-required="The ShowSearch field is required." id="ShowSearch" name="ShowSearch" />
+				<input type="hidden" data-val="true" data-val-required="The GrupoId field is required." id="GrupoId" name="GrupoId" value="3" />
+				<input type="hidden" value="10" data-val="true" data-val-required="The &#xCD;tens por p&#xE1;gina field is required." id="ItemsPerPage" name="ItemsPerPage" />
+				<input type="hidden" value="DataHoraDecrescente" data-val="true" data-val-required="The Ordena&#xE7;&#xE3;o field is required." id="Ordenacao" name="Ordenacao" />
+
+				<div class="row align-items-start">
+					<div class="col-md-3 mb-2">
+						<label for="Textual-TipoId" class="form-label">Tipo</label>
+						<select id="Textual-TipoId" multiple class="form-select form-multiselect ajax-handler" data-multiselect-selectall="true" data-ajax-handler-subtipos="#Textual-SubtipoId" data-ajax-handler-subtipos-fields-tipoId="#Textual-TipoId" data-val="true" data-val-required="O campo &#x27;Tipo&#x27; &#xE9; obrigat&#xF3;rio." name="TipoId"><option selected="selected" value="40">Indica&#xE7;&#xF5;es</option>
+<option value="41">Mo&#xE7;&#xF5;es</option>
+<option value="36">Projetos de Decreto Legislativo</option>
+<option value="34">Projetos de Lei</option>
+<option value="33">Projetos de Lei Complementar</option>
+<option value="37">Projetos de Resolu&#xE7;&#xE3;o</option>
+<option value="38">Proposta de Emenda &#xE0; Lei Org&#xE2;nica</option>
+<option value="39">Requerimentos</option>
+<option value="31">Vetos</option>
+</select>
+					</div>
+					<div class="col-md mb-2">
+						<label for="Textual-SubtipoId" class="form-label">Subtipo</label>
+						<select id="Textual-SubtipoId" class="form-select form-select2" data-ajax-handler-empty="" name="SubtipoId">
+							<option value="">&nbsp;</option>
+						</select>
+					</div>
+					<div class="col-md mb-2">
+						<div class="form-check float-end">
+							<label for="Textual-NoTexto" class="form-check-label">No Texto</label>
+							<input id="Textual-NoTexto" type="checkbox" class="form-check-input" data-val="true" data-val-required="The No Texto field is required." name="NoTexto" value="true" />
+						</div>
+						<label for="Textual-Ementa" class="form-label">Assunto</label>
+						<input id="Textual-Ementa" class="form-control" type="text" name="Ementa" value="" />
+					</div>
+					<div class="col-md-2 mb-2 mt-md-4 pt-md-2">
+						<button type="submit" class="form-control btn btn-primary"><span class="fa fa-search" aria-hidden="true"></span> Pesquisar</button>
+					</div>
+				</div>
+			<input name="NoTexto" type="hidden" value="false" /></form>
+		</div>
+
+		<div id="pesquisa-avancada" class="tab-pane fade show active">
+			<form method="get">
+				<input type="hidden" value="Avancada" id="Pesquisa" name="Pesquisa" />
+				<input type="hidden" value="False" data-val="true" data-val-required="The ShowSearch field is required." id="ShowSearch" name="ShowSearch" />
+				<input type="hidden" data-val="true" data-val-required="The GrupoId field is required." id="GrupoId" name="GrupoId" value="3" />
+
+				<div class="row align-items-start">
+					<div class="col-md-3 mb-2">
+						<label for="Avancada-TipoId" class="form-label">Tipo</label>
+						<select id="Avancada-TipoId" multiple class="form-select form-multiselect ajax-handler" data-multiselect-selectall="true" data-ajax-handler-subtipos="#Avancada-SubtipoId" data-ajax-handler-subtipos-fields-tipoId="#Avancada-TipoId" data-val="true" data-val-required="O campo &#x27;Tipo&#x27; &#xE9; obrigat&#xF3;rio." name="TipoId"><option selected="selected" value="40">Indica&#xE7;&#xF5;es</option>
+<option value="41">Mo&#xE7;&#xF5;es</option>
+<option value="36">Projetos de Decreto Legislativo</option>
+<option value="34">Projetos de Lei</option>
+<option value="33">Projetos de Lei Complementar</option>
+<option value="37">Projetos de Resolu&#xE7;&#xE3;o</option>
+<option value="38">Proposta de Emenda &#xE0; Lei Org&#xE2;nica</option>
+<option value="39">Requerimentos</option>
+<option value="31">Vetos</option>
+</select>
+					</div>
+					<div class="col-md mb-2">
+						<label for="Avancada-SubtipoId" class="form-label">Subtipo</label>
+						<select id="Avancada-SubtipoId" class="form-select form-select2" data-ajax-handler-empty="" name="SubtipoId">
+							<option value="">&nbsp;</option>
+						</select>
+					</div>
+					<div class="col-md mb-2">
+						<label class="form-label" for="Numeracao">Numera&#xE7;&#xE3;o</label>
+						<select class="form-select" id="Numeracao" name="Numeracao"><option selected="selected" value="Documento">Documento</option>
+<option value="Protocolo">Protocolo</option>
+<option value="Processo">Processo</option>
+</select>
+					</div>
+					<div class="col-md mb-2">
+						<label for="Avancada-NumeroSufixo" class="form-label">N&#xFA;mero</label>
+						<input id="Avancada-NumeroSufixo" class="form-control form-number-suffix-adv" type="text" name="NumeroSufixo" value="" />
+					</div>
+						<div class="col-md mb-2">
+							<label for="Avancada-NumeroFinal" class="form-label">at&#xE9;</label>
+							<input id="Avancada-NumeroFinal" inputmode="numeric" class="form-control" type="text" name="NumeroFinal" value="" />
+						</div>
+					<div class="col-md mb-2">
+						<label for="Avancada-Ano" class="form-label">Ano</label>
+						<input id="Avancada-Ano" class="form-control" type="text" name="Ano" value="2025" />
+					</div>
+						<div class="w-100"></div>
+					<div class="col-md-3 mb-2">
+						<label for="Avancada-Data" class="form-label">Data</label>
+						<div class="input-group form-date-adv">
+							<input id="Avancada-Data" type="text" class="form-control" data-val="true" data-val-date="Data inv&#xE1;lida" name="Data" value="">
+							<span class="input-group-text"><span class="fa fa-calendar"></span></span>
+						</div>
+					</div>
+						<div class="col-md-3 mb-2">
+							<label for="Avancada-DataFinal" class="form-label">at&#xE9;</label>
+							<div class="input-group form-date">
+								<input id="Avancada-DataFinal" type="text" class="form-control" data-val="true" data-val-date="Data inv&#xE1;lida" name="DataFinal" value="">
+								<span class="input-group-text"><span class="fa fa-calendar"></span></span>
+							</div>
+						</div>
+					
+				</div>
+				<div class="row align-items-start">
+					<div class="col-md mb-2">
+						<div class="form-check float-end">
+							<label for="Avancada-NoTexto" class="form-check-label">No Texto</label>
+							<input id="Avancada-NoTexto" type="checkbox" class="form-check-input" data-val="true" data-val-required="The No Texto field is required." name="NoTexto" value="true" />
+						</div>
+						<label for="Avancada-Ementa" class="form-label">Assunto</label>
+						<input id="Avancada-Ementa" class="form-control" type="text" name="Ementa" value="" />
+					</div>
+					<div class="col-md mb-2">
+						<label for="Avancada-Observacoes" class="form-label">Observa&#xE7;&#xF5;es</label>
+						<input id="Avancada-Observacoes" class="form-control" type="text" name="Observacoes" value="" />
+					</div>
+				</div>
+				<div class="row align-items-start">
+					<div class="col-md mb-2">
+						<label for="Avancada-SituacaoId" class="form-label">Situa&#xE7;&#xE3;o</label>
+						<select id="Avancada-SituacaoId" class="form-select form-select2" name="SituacaoId">
+							<option value="">&nbsp;</option>
+						<option value="2">Alterado (a)</option>
+<option value="10">Aprovado(a)</option>
+<option value="14">Arquivado (a)</option>
+<option value="4">Em Andamento</option>
+<option value="3">Encaminhado (a) </option>
+<option value="17">Expediente</option>
+<option value="20">Ordem do Dia</option>
+<option value="16">Prejudicado (a)</option>
+<option value="11">Rejeitado(a)</option>
+<option value="1">Respondido(a)</option>
+<option value="12">Retirado(a)</option>
+<option value="13">Sancionado (a) </option>
+<option value="23">Tramitando</option>
+<option value="19">Transformado em outra propositura</option>
+<option value="15">Vetado</option>
+<option value="18">Vetado Parcialmente</option>
+<option value="9">Veto Rejeitado</option>
+</select>
+					</div>
+					<div class="col-md mb-2">
+						<label for="Avancada-ClassificacaoId" class="form-label">Classifica&#xE7;&#xE3;o</label>
+						<select id="Avancada-ClassificacaoId" class="form-select form-select2" name="ClassificacaoId">
+							<option value="">&nbsp;</option>
+						<option value="24">EDILIDADE</option>
+<option value="1">FINAN&#xC7;AS E OR&#xC7;AMENTO</option>
+<option value="17">HOMENAGENS</option>
+</select>
+					</div>
+					<div class="col-md mb-2">
+						<label for="Avancada-RegimeId" class="form-label">Regime</label>
+						<select id="Avancada-RegimeId" class="form-select" name="RegimeId">
+							<option value=""></option>
+						<option value="3">N&#xE3;o se aplica</option>
+<option value="1">Ordin&#xE1;rio</option>
+<option value="2">Urgente</option>
+</select>
+					</div>
+					<div class="col-md mb-2">
+						<label for="Avancada-QuorumId" class="form-label">Qu&#xF3;rum</label>
+						<select id="Avancada-QuorumId" class="form-select" name="QuorumId">
+							<option value=""></option>
+						<option value="3">Maioria absoluta</option>
+<option value="4">Maioria de 2/3</option>
+<option value="5">MAIORIA QUALIFICADA</option>
+<option value="1">Maioria simples</option>
+<option value="2">N&#xE3;o se aplica</option>
+<option value="6">Rejei&#xE7;&#xE3;o somente com 2/3</option>
+</select>
+					</div>
+				</div>
+				<div class="row align-items-start">
+					<div class="col-md-2 mb-2">
+						<label for="Avancada-TipoAutorId" class="form-label">Tipo de Autor</label>
+						<select id="Avancada-TipoAutorId" class="form-select form-select2" name="TipoAutorId">
+							<option value="">&nbsp;</option>
+						<option value="1">Vereadores</option>
+<option value="2">Prefeitos</option>
+<option value="3">Mesas</option>
+<option value="4">Comiss&#xF5;es Permanentes</option>
+<option value="8">Org&#xE3;os Interno</option>
+<option value="12">Correspondentes</option>
+</select>
+					</div>
+					<div class="col-md mb-2">
+						<div class="form-check float-end">
+							<label class="form-check-label" for="Avancada-iniciativas-panel-todos">Todos</label>
+							<input type="checkbox" id="Avancada-iniciativas-panel-todos" class="form-check-input">
+						</div>
+						<label for="Avancada-AutorId" class="form-label">Autor</label>
+						<select id="Avancada-AutorId" class="form-select form-select-autores" data-tipoautor-id="#Avancada-TipoAutorId" data-tipoautor-vazio="true" data-tipoautor-todos="#Avancada-iniciativas-panel-todos" name="AutorId">
+							<option value="">&nbsp;</option>
+							
+						</select>
+					</div>
+					<div class="col-md-2 mb-2">
+						<label for="Avancada-TipoIniciativaId" class="form-label">Iniciativa</label>
+						<select id="Avancada-TipoIniciativaId" class="form-select form-select2" name="TipoIniciativaId">
+							<option value="">&nbsp;</option>
+						<option value="1">Autor</option>
+<option value="3">Coautor</option>
+<option value="2">Promulga&#xE7;&#xE3;o</option>
+</select>
+					</div>
+				</div>
+				<div class="row align-items-start">
+					<div class="col-md mb-2">
+						<label for="Avancada-Ordenacao" class="form-label">Ordena&#xE7;&#xE3;o</label>
+						<select id="Avancada-Ordenacao" class="form-select" data-val="true" data-val-required="The Ordena&#xE7;&#xE3;o field is required." name="Ordenacao">
+						<option value="0">Ano Decrescente/N&#xFA;mero Crescente</option>
+<option value="1">Ano/N&#xFA;mero Decrescente</option>
+<option value="2">Ano/N&#xFA;mero Crescente</option>
+<option selected="selected" value="3">Data/Hora Decrescente</option>
+<option value="4">Data/Hora Crescente</option>
+</select>
+					</div>
+					<div class="col-md mb-2">
+						<label for="Avancada-ItemsPerPage" class="form-label">&#xCD;tens por p&#xE1;gina</label>
+						<select id="Avancada-ItemsPerPage" class="form-select" data-val="true" data-val-required="The &#xCD;tens por p&#xE1;gina field is required." name="ItemsPerPage">
+							<option value="15" selected="selected">15</option>
+							<option value="25">25</option>
+							<option value="50">50</option>
+							<option value="100">100</option>
+						</select>
+					</div>
+					<div class="col-md-2 mb-2 mt-md-4 pt-md-2">
+						<button type="submit" class="form-control btn btn-primary"><span class="fa fa-search" aria-hidden="true"></span> Pesquisar</button>
+					</div>
+					<div class="col-md-2 mb-2 mt-md-4 pt-md-2">
+						<button type="reset" class="form-control btn btn-warning"><span class="fa fa-brush" aria-hidden="true"></span> Limpar campos</button>
+					</div>
+				</div>
+			<input name="NoTexto" type="hidden" value="false" /></form>
+		</div>
+	</div>
+</div>
+
+<nav class="d-print-none navbar navbar-expand-lg bg-body-secondary">
+	<div class="container-fluid">
+		<div class="btn-toolbar">
+			<button class="btn btn-secondary" type="button" data-bs-toggle="collapse" data-bs-target="#documento-search" aria-expanded="false" aria-controls="documento-search" title="Painel de pesquisa"><span class="fa fa-search" aria-hidden="true"></span> <span class="d-none d-sm-inline">Painel de pesquisa</span></button>
+		</div>
+		<div class="d-print-none d-flex">
+			<div class="dropdown">
+				<button type="button" class="btn btn-outline-primary dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+					<span class="fa-solid fa-file-export" aria-hidden="true"></span> <span class="d-none d-sm-inline">Exportar</span>
+				</button>
+				<ul class="dropdown-menu dropdown-menu-end">
+					<li>
+						<a href="https://www.camaracordeiropolis.sp.gov.br/siscam/Documentos?Pesquisa=Avancada&amp;GrupoId=3&amp;TipoId=40&amp;Ano=2025&amp;Numeracao=Documento&amp;Ordenacao=3&amp;ItemsPerPage=15&amp;NoTexto=false&Export=Printer" target="_blank" class="dropdown-item"><span class="fa-solid fa-print" aria-hidden="true"></span> Para Impressão</a>
+					</li>
+					<li>
+						<a href="https://www.camaracordeiropolis.sp.gov.br/siscam/Documentos?Pesquisa=Avancada&amp;GrupoId=3&amp;TipoId=40&amp;Ano=2025&amp;Numeracao=Documento&amp;Ordenacao=3&amp;ItemsPerPage=15&amp;NoTexto=false&Export=Pdf" target="_blank" class="dropdown-item"><span class="fa-regular fa-file-pdf" aria-hidden="true"></span> Para PDF</a>
+					</li>
+					<li>
+						<a href="https://www.camaracordeiropolis.sp.gov.br/siscam/Documentos?Pesquisa=Avancada&amp;GrupoId=3&amp;TipoId=40&amp;Ano=2025&amp;Numeracao=Documento&amp;Ordenacao=3&amp;ItemsPerPage=15&amp;NoTexto=false&Export=Csv" target="_blank" class="dropdown-item"><span class="fa-solid fa-file-csv" aria-hidden="true"></span> Para CSV</a>
+					</li>
+					<li>
+						<a href="https://www.camaracordeiropolis.sp.gov.br/siscam/Documentos?Pesquisa=Avancada&amp;GrupoId=3&amp;TipoId=40&amp;Ano=2025&amp;Numeracao=Documento&amp;Ordenacao=3&amp;ItemsPerPage=15&amp;NoTexto=false&Export=Xlsx" class="dropdown-item"><span class="fa-regular fa-file-excel" aria-hidden="true"></span> Para Excel (XLSX)</a>
+					</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+</nav>
+
+
+
+	<div class="data-list data-list-striped data-list-hover mt-3">
+			<div class="data-list-item">
+				<div class="clearfix">
+					<h4 class="float-start">
+						<a href="/Siscam/Documentos/Details?id=88507&amp;grupoId=3">Indica&#xE7;&#xE3;o N&#xBA; 957/2025</a>
+					</h4>
+
+					<div class="float-end">
+						
+    <ul class="list-inline m-0">
+                <li class="list-inline-item"><a target="_blank" title="INDICA&#xC7;&#xC3;O 225" href="/Siscam/Documentos?handler=Arquivo&amp;id=127011"><span class="fa-2x fa-icon-ext" data-extension="pdf" aria-hidden="true"></span></a></li>
+                <li class="list-inline-item"><a target="_blank" title="957remessa" href="/Siscam/Documentos?handler=Arquivo&amp;id=128530"><span class="fa-2x fa-icon-ext" data-extension="pdf" aria-hidden="true"></span></a></li>
+    </ul>
+
+					</div>
+				</div>
+
+				
+<div class="row">
+    
+
+    <p class="col-md">
+        <strong>Data:</strong>
+        22/12/2025
+    </p>
+
+
+        <p class="col-md">
+            <strong>Protocolo:</strong>
+            3005/2025
+        </p>
+
+    
+</div>
+
+
+
+<div class="row">
+    
+
+    <p class="col-md">
+        <strong>Regime:</strong>
+        Ordin&#xE1;rio
+    </p>
+
+    
+
+    
+
+    <p class="col-md">
+        <strong>Situa&#xE7;&#xE3;o:</strong>
+        Encaminhado (a) 
+    </p>
+</div>
+
+<p class="text-justify">
+    <strong>Assunto:</strong>
+    Manuten&#xE7;&#xE3;o geral em toda a extens&#xE3;o da cal&#xE7;ada da Escola Jamil.
+</p>
+
+
+
+
+		<p>
+			<strong>Autor: </strong>
+Vilson Natal Caleffi (Caleffi)		</p>
+
+
+
+
+				<p>
+					<strong>Documentos Relacionados:</strong>
+						<a title="Resposta N&#xBA; 1/2026" href="/Siscam/Documentos/Details?id=92141">Resposta N&#xBA; 1/2026</a>				</p>
+			</div>
+			<div class="data-list-item">
+				<div class="clearfix">
+					<h4 class="float-start">
+						<a href="/Siscam/Documentos/Details?id=88499&amp;grupoId=3">Indica&#xE7;&#xE3;o N&#xBA; 956/2025</a>
+					</h4>
+
+					<div class="float-end">
+						
+    <ul class="list-inline m-0">
+                <li class="list-inline-item"><a target="_blank" title="INDICA&#xC7;&#xC3;O 224" href="/Siscam/Documentos?handler=Arquivo&amp;id=127007"><span class="fa-2x fa-icon-ext" data-extension="pdf" aria-hidden="true"></span></a></li>
+                <li class="list-inline-item"><a target="_blank" title="956remessa" href="/Siscam/Documentos?handler=Arquivo&amp;id=128534"><span class="fa-2x fa-icon-ext" data-extension="pdf" aria-hidden="true"></span></a></li>
+    </ul>
+
+					</div>
+				</div>
+
+				
+<div class="row">
+    
+
+    <p class="col-md">
+        <strong>Data:</strong>
+        22/12/2025
+    </p>
+
+
+        <p class="col-md">
+            <strong>Protocolo:</strong>
+            3004/2025
+        </p>
+
+    
+</div>
+
+
+
+<div class="row">
+    
+
+    <p class="col-md">
+        <strong>Regime:</strong>
+        Ordin&#xE1;rio
+    </p>
+
+    
+
+    
+
+    <p class="col-md">
+        <strong>Situa&#xE7;&#xE3;o:</strong>
+        Encaminhado (a) 
+    </p>
+</div>
+
+<p class="text-justify">
+    <strong>Assunto:</strong>
+    Servi&#xE7;o de tapa buraco na Rua Alice Zaia Gardezani na altura no n&#xFA;mero 845 no Jd. S&#xE3;o Francisco.
+</p>
+
+
+
+
+		<p>
+			<strong>Autor: </strong>
+Vilson Natal Caleffi (Caleffi)		</p>
+
+
+
+
+				<p>
+					<strong>Documentos Relacionados:</strong>
+						<a title="Resposta N&#xBA; 1/2026" href="/Siscam/Documentos/Details?id=92117">Resposta N&#xBA; 1/2026</a>				</p>
+			</div>
+			<div class="data-list-item">
+				<div class="clearfix">
+					<h4 class="float-start">
+						<a href="/Siscam/Documentos/Details?id=88427&amp;grupoId=3">Indica&#xE7;&#xE3;o N&#xBA; 955/2025</a>
+					</h4>
+
+					<div class="float-end">
+						
+    <ul class="list-inline m-0">
+                <li class="list-inline-item"><a target="_blank" title="Indicacao pagamento da diferen&#xE7;a da pandemia" href="/Siscam/Documentos?handler=Arquivo&amp;id=126427"><span class="fa-2x fa-icon-ext" data-extension="pdf" aria-hidden="true"></span></a></li>
+                <li class="list-inline-item"><a target="_blank" title="955remessa" href="/Siscam/Documentos?handler=Arquivo&amp;id=128538"><span class="fa-2x fa-icon-ext" data-extension="pdf" aria-hidden="true"></span></a></li>
+    </ul>
+
+					</div>
+				</div>
+
+				
+<div class="row">
+    
+
+    <p class="col-md">
+        <strong>Data:</strong>
+        22/12/2025
+    </p>
+
+
+        <p class="col-md">
+            <strong>Protocolo:</strong>
+            2985/2025
+        </p>
+
+    
+</div>
+
+
+
+<div class="row">
+    
+
+    <p class="col-md">
+        <strong>Regime:</strong>
+        Ordin&#xE1;rio
+    </p>
+
+    
+
+    
+
+    <p class="col-md">
+        <strong>Situa&#xE7;&#xE3;o:</strong>
+        Encaminhado (a) 
+    </p>
+</div>
+
+<p class="text-justify">
+    <strong>Assunto:</strong>
+    seja observado o projeto que aprovou o descongelamento do pagamento dos benef&#xED;cios como: anu&#xEA;nio, tri&#xEA;nio, quinqu&#xEA;nio, sexta-parte, licen&#xE7;a-pr&#xEA;mio e mecanismos equivalentes e, posteriormente, que seja realizados os pagamentos dos retroativos da pandemia covid-19 aos funcion&#xE1;rios p&#xFA;blicos que faz jus.
+</p>
+
+
+
+
+		<p>
+			<strong>Autor: </strong>
+Valmir Sanches (Valmir)		</p>
+
+
+
+
+				<p>
+					<strong>Documentos Relacionados:</strong>
+						<a title="Resposta N&#xBA; 1/2026" href="/Siscam/Documentos/Details?id=89977">Resposta N&#xBA; 1/2026</a>				</p>
+			</div>
+			<div class="data-list-item">
+				<div class="clearfix">
+					<h4 class="float-start">
+						<a href="/Siscam/Documentos/Details?id=88387&amp;grupoId=3">Indica&#xE7;&#xE3;o N&#xBA; 954/2025</a>
+					</h4>
+
+					<div class="float-end">
+						
+    <ul class="list-inline m-0">
+                <li class="list-inline-item"><a target="_blank" title="INDICA&#xC7;&#xC3;O 223" href="/Siscam/Documentos?handler=Arquivo&amp;id=126507"><span class="fa-2x fa-icon-ext" data-extension="pdf" aria-hidden="true"></span></a></li>
+                <li class="list-inline-item"><a target="_blank" title="954remessa" href="/Siscam/Documentos?handler=Arquivo&amp;id=128542"><span class="fa-2x fa-icon-ext" data-extension="pdf" aria-hidden="true"></span></a></li>
+    </ul>
+
+					</div>
+				</div>
+
+				
+<div class="row">
+    
+
+    <p class="col-md">
+        <strong>Data:</strong>
+        19/12/2025
+    </p>
+
+
+        <p class="col-md">
+            <strong>Protocolo:</strong>
+            2984/2025
+        </p>
+
+    
+</div>
+
+
+
+<div class="row">
+    
+
+    <p class="col-md">
+        <strong>Regime:</strong>
+        Ordin&#xE1;rio
+    </p>
+
+    
+
+    
+
+    <p class="col-md">
+        <strong>Situa&#xE7;&#xE3;o:</strong>
+        Encaminhado (a) 
+    </p>
+</div>
+
+<p class="text-justify">
+    <strong>Assunto:</strong>
+    Servi&#xE7;os de tapa buraco na Avenida Aristeu Marcicano no Distrito Industrial Flaminio Levy.
+</p>
+
+
+
+
+		<p>
+			<strong>Autor: </strong>
+Vilson Natal Caleffi (Caleffi)		</p>
+
+
+
+
+				<p>
+					<strong>Documentos Relacionados:</strong>
+						<a title="Resposta N&#xBA; 1/2026" href="/Siscam/Documentos/Details?id=92113">Resposta N&#xBA; 1/2026</a>				</p>
+			</div>
+			<div class="data-list-item">
+				<div class="clearfix">
+					<h4 class="float-start">
+						<a href="/Siscam/Documentos/Details?id=88359&amp;grupoId=3">Indica&#xE7;&#xE3;o N&#xBA; 953/2025</a>
+					</h4>
+
+					<div class="float-end">
+						
+    <ul class="list-inline m-0">
+                <li class="list-inline-item"><a target="_blank" title="Burraco Rua Jos&#xE9; Broeto" href="/Siscam/Documentos?handler=Arquivo&amp;id=126395"><span class="fa-2x fa-icon-ext" data-extension="pdf" aria-hidden="true"></span></a></li>
+                <li class="list-inline-item"><a target="_blank" title="953remessa" href="/Siscam/Documentos?handler=Arquivo&amp;id=128546"><span class="fa-2x fa-icon-ext" data-extension="pdf" aria-hidden="true"></span></a></li>
+    </ul>
+
+					</div>
+				</div>
+
+				
+<div class="row">
+    
+
+    <p class="col-md">
+        <strong>Data:</strong>
+        17/12/2025
+    </p>
+
+
+        <p class="col-md">
+            <strong>Protocolo:</strong>
+            2974/2025
+        </p>
+
+    
+</div>
+
+
+
+<div class="row">
+    
+
+    <p class="col-md">
+        <strong>Regime:</strong>
+        Ordin&#xE1;rio
+    </p>
+
+    
+
+    
+
+    <p class="col-md">
+        <strong>Situa&#xE7;&#xE3;o:</strong>
+        Encaminhado (a) 
+    </p>
+</div>
+
+<p class="text-justify">
+    <strong>Assunto:</strong>
+    A realiza&#xE7;&#xE3;o de tapa-buraco na Rua Luiz Broeto, esquina com a Rua Anna A. R. Alves, no Jd. Lise.
+</p>
+
+
+
+
+		<p>
+			<strong>Autor: </strong>
+Rozimar Rodrigues de Oliveira (Rozimar)		</p>
+
+
+
+
+				<p>
+					<strong>Documentos Relacionados:</strong>
+						<a title="Resposta N&#xBA; 1/2026" href="/Siscam/Documentos/Details?id=92021">Resposta N&#xBA; 1/2026</a>				</p>
+			</div>
+			<div class="data-list-item">
+				<div class="clearfix">
+					<h4 class="float-start">
+						<a href="/Siscam/Documentos/Details?id=88355&amp;grupoId=3">Indica&#xE7;&#xE3;o N&#xBA; 952/2025</a>
+					</h4>
+
+					<div class="float-end">
+						
+    <ul class="list-inline m-0">
+                <li class="list-inline-item"><a target="_blank" title="indicacao paulo av aristeu marciccano (1)" href="/Siscam/Documentos?handler=Arquivo&amp;id=126319"><span class="fa-2x fa-icon-ext" data-extension="pdf" aria-hidden="true"></span></a></li>
+                <li class="list-inline-item"><a target="_blank" title="952remessa" href="/Siscam/Documentos?handler=Arquivo&amp;id=128550"><span class="fa-2x fa-icon-ext" data-extension="pdf" aria-hidden="true"></span></a></li>
+    </ul>
+
+					</div>
+				</div>
+
+				
+<div class="row">
+    
+
+    <p class="col-md">
+        <strong>Data:</strong>
+        16/12/2025
+    </p>
+
+
+        <p class="col-md">
+            <strong>Protocolo:</strong>
+            2973/2025
+        </p>
+
+    
+</div>
+
+
+
+<div class="row">
+    
+
+    <p class="col-md">
+        <strong>Regime:</strong>
+        Ordin&#xE1;rio
+    </p>
+
+    
+
+    
+
+    <p class="col-md">
+        <strong>Situa&#xE7;&#xE3;o:</strong>
+        Encaminhado (a) 
+    </p>
+</div>
+
+<p class="text-justify">
+    <strong>Assunto:</strong>
+    avalia&#xE7;&#xE3;o para a remo&#xE7;&#xE3;o da &#xE1;rvore e da lixeira que fica no cruzamento da Rua Angelo Zaros com a Avenida Aristeu Marcicano no Jardim Progresso
+</p>
+
+
+
+
+		<p>
+			<strong>Autor: </strong>
+Paulo Cesar Morais de Oliveira (Paulo da Educa&#xE7;&#xE3;o)		</p>
+
+
+
+
+				<p>
+					<strong>Documentos Relacionados:</strong>
+						<a title="Resposta N&#xBA; 1/2026" href="/Siscam/Documentos/Details?id=92017">Resposta N&#xBA; 1/2026</a>				</p>
+			</div>
+			<div class="data-list-item">
+				<div class="clearfix">
+					<h4 class="float-start">
+						<a href="/Siscam/Documentos/Details?id=87943&amp;grupoId=3">Indica&#xE7;&#xE3;o N&#xBA; 951/2025</a>
+					</h4>
+
+					<div class="float-end">
+						
+    <ul class="list-inline m-0">
+                <li class="list-inline-item"><a target="_blank" title="ponto de onibus certo" href="/Siscam/Documentos?handler=Arquivo&amp;id=125363"><span class="fa-2x fa-icon-ext" data-extension="pdf" aria-hidden="true"></span></a></li>
+                <li class="list-inline-item"><a target="_blank" title="ponto de onibus certo" href="/Siscam/Documentos?handler=Arquivo&amp;id=125395"><span class="fa-2x fa-icon-ext" data-extension="pdf" aria-hidden="true"></span></a></li>
+    </ul>
+
+					</div>
+				</div>
+
+				
+<div class="row">
+    
+
+    <p class="col-md">
+        <strong>Data:</strong>
+        09/12/2025
+    </p>
+
+
+        <p class="col-md">
+            <strong>Protocolo:</strong>
+            2924/2025
+        </p>
+
+    
+</div>
+
+
+
+<div class="row">
+    
+
+    <p class="col-md">
+        <strong>Regime:</strong>
+        Ordin&#xE1;rio
+    </p>
+
+    
+
+    
+
+    <p class="col-md">
+        <strong>Situa&#xE7;&#xE3;o:</strong>
+        Encaminhado (a) 
+    </p>
+</div>
+
+<p class="text-justify">
+    <strong>Assunto:</strong>
+    Que seja estudada, a possibilidade de instala&#xE7;&#xE3;o de um ponto de &#xF4;nibus coberto nas proximidades da Escola Estadual Od&#xE9;cio Lucke, localizada na Avenida Aristeu Marcicano.
+</p>
+
+
+
+
+		<p>
+			<strong>Autor: </strong>
+Deize Cristina Bettin Carron (Deize Bettin)		</p>
+
+
+
+
+				<p>
+					<strong>Documentos Relacionados:</strong>
+						<a title="Resposta N&#xBA; 1/2026" href="/Siscam/Documentos/Details?id=91950">Resposta N&#xBA; 1/2026</a>				</p>
+			</div>
+			<div class="data-list-item">
+				<div class="clearfix">
+					<h4 class="float-start">
+						<a href="/Siscam/Documentos/Details?id=87939&amp;grupoId=3">Indica&#xE7;&#xE3;o N&#xBA; 950/2025</a>
+					</h4>
+
+					<div class="float-end">
+						
+    <ul class="list-inline m-0">
+                <li class="list-inline-item"><a target="_blank" title="INDICA&#xC7;&#xC3;O 222" href="/Siscam/Documentos?handler=Arquivo&amp;id=125359"><span class="fa-2x fa-icon-ext" data-extension="pdf" aria-hidden="true"></span></a></li>
+                <li class="list-inline-item"><a target="_blank" title="INDICA&#xC7;&#xC3;O 222" href="/Siscam/Documentos?handler=Arquivo&amp;id=125443"><span class="fa-2x fa-icon-ext" data-extension="pdf" aria-hidden="true"></span></a></li>
+    </ul>
+
+					</div>
+				</div>
+
+				
+<div class="row">
+    
+
+    <p class="col-md">
+        <strong>Data:</strong>
+        08/12/2025
+    </p>
+
+
+        <p class="col-md">
+            <strong>Protocolo:</strong>
+            2923/2025
+        </p>
+
+    
+</div>
+
+
+
+<div class="row">
+    
+
+    <p class="col-md">
+        <strong>Regime:</strong>
+        Ordin&#xE1;rio
+    </p>
+
+    
+
+    
+
+    <p class="col-md">
+        <strong>Situa&#xE7;&#xE3;o:</strong>
+        Encaminhado (a) 
+    </p>
+</div>
+
+<p class="text-justify">
+    <strong>Assunto:</strong>
+    Remo&#xE7;&#xE3;o da Academia ao Ar Livre instalada no estacionamento externo da Igreja de Cascalho.
+</p>
+
+
+
+
+		<p>
+			<strong>Autor: </strong>
+Vilson Natal Caleffi (Caleffi)		</p>
+
+
+
+
+				<p>
+					<strong>Documentos Relacionados:</strong>
+						<a title="Resposta N&#xBA; 1/2026" href="/Siscam/Documentos/Details?id=90922">Resposta N&#xBA; 1/2026</a>				</p>
+			</div>
+			<div class="data-list-item">
+				<div class="clearfix">
+					<h4 class="float-start">
+						<a href="/Siscam/Documentos/Details?id=87935&amp;grupoId=3">Indica&#xE7;&#xE3;o N&#xBA; 949/2025</a>
+					</h4>
+
+					<div class="float-end">
+						
+    <ul class="list-inline m-0">
+                <li class="list-inline-item"><a target="_blank" title="INDICA&#xC7;&#xC3;O 221" href="/Siscam/Documentos?handler=Arquivo&amp;id=125355"><span class="fa-2x fa-icon-ext" data-extension="pdf" aria-hidden="true"></span></a></li>
+                <li class="list-inline-item"><a target="_blank" title="INDICA&#xC7;&#xC3;O 221" href="/Siscam/Documentos?handler=Arquivo&amp;id=125439"><span class="fa-2x fa-icon-ext" data-extension="pdf" aria-hidden="true"></span></a></li>
+    </ul>
+
+					</div>
+				</div>
+
+				
+<div class="row">
+    
+
+    <p class="col-md">
+        <strong>Data:</strong>
+        08/12/2025
+    </p>
+
+
+        <p class="col-md">
+            <strong>Protocolo:</strong>
+            2922/2025
+        </p>
+
+    
+</div>
+
+
+
+<div class="row">
+    
+
+    <p class="col-md">
+        <strong>Regime:</strong>
+        Ordin&#xE1;rio
+    </p>
+
+    
+
+    
+
+    <p class="col-md">
+        <strong>Situa&#xE7;&#xE3;o:</strong>
+        Encaminhado (a) 
+    </p>
+</div>
+
+<p class="text-justify">
+    <strong>Assunto:</strong>
+    Instala&#xE7;&#xE3;o de lombada na Rua Santo Peruche na altura do n&#xFA;mero 227 no Jardim Santa Luzia.
+</p>
+
+
+
+
+		<p>
+			<strong>Autor: </strong>
+Vilson Natal Caleffi (Caleffi)		</p>
+
+
+
+
+				<p>
+					<strong>Documentos Relacionados:</strong>
+						<a title="Resposta N&#xBA; 1/2025" href="/Siscam/Documentos/Details?id=88415">Resposta N&#xBA; 1/2025</a>, 						<a title="Resposta N&#xBA; 2/2025" href="/Siscam/Documentos/Details?id=88419">Resposta N&#xBA; 2/2025</a>				</p>
+			</div>
+			<div class="data-list-item">
+				<div class="clearfix">
+					<h4 class="float-start">
+						<a href="/Siscam/Documentos/Details?id=87915&amp;grupoId=3">Indica&#xE7;&#xE3;o N&#xBA; 948/2025</a>
+					</h4>
+
+					<div class="float-end">
+						
+    <ul class="list-inline m-0">
+                <li class="list-inline-item"><a target="_blank" title="Sinaliza&#xE7;&#xE3;o Av. presidente vargas" href="/Siscam/Documentos?handler=Arquivo&amp;id=125347"><span class="fa-2x fa-icon-ext" data-extension="pdf" aria-hidden="true"></span></a></li>
+                <li class="list-inline-item"><a target="_blank" title="948remessa" href="/Siscam/Documentos?handler=Arquivo&amp;id=125751"><span class="fa-2x fa-icon-ext" data-extension="pdf" aria-hidden="true"></span></a></li>
+    </ul>
+
+					</div>
+				</div>
+
+				
+<div class="row">
+    
+
+    <p class="col-md">
+        <strong>Data:</strong>
+        08/12/2025
+    </p>
+
+
+        <p class="col-md">
+            <strong>Protocolo:</strong>
+            2917/2025
+        </p>
+
+    
+</div>
+
+
+
+<div class="row">
+    
+
+    <p class="col-md">
+        <strong>Regime:</strong>
+        Ordin&#xE1;rio
+    </p>
+
+    
+
+    
+
+    <p class="col-md">
+        <strong>Situa&#xE7;&#xE3;o:</strong>
+        Encaminhado (a) 
+    </p>
+</div>
+
+<p class="text-justify">
+    <strong>Assunto:</strong>
+    que seja realizado a sinaliza&#xE7;&#xE3;o adequada no trecho da rotat&#xF3;ria da Avenida Presidente Vargas, no acesso &#xE0; Rua Pedro Zanareli, incluindo a instala&#xE7;&#xE3;o de placas informativas indicando que a referida via &#xE9; m&#xE3;o dupla.
+</p>
+
+
+
+
+		<p>
+			<strong>Autor: </strong>
+Rozimar Rodrigues de Oliveira (Rozimar)		</p>
+
+
+
+
+				<p>
+					<strong>Documentos Relacionados:</strong>
+						<a title="Resposta N&#xBA; 1/2026" href="/Siscam/Documentos/Details?id=89311">Resposta N&#xBA; 1/2026</a>, 						<a title="Resposta N&#xBA; 2/2026" href="/Siscam/Documentos/Details?id=89797">Resposta N&#xBA; 2/2026</a>				</p>
+			</div>
+			<div class="data-list-item">
+				<div class="clearfix">
+					<h4 class="float-start">
+						<a href="/Siscam/Documentos/Details?id=87911&amp;grupoId=3">Indica&#xE7;&#xE3;o N&#xBA; 947/2025</a>
+					</h4>
+
+					<div class="float-end">
+						
+    <ul class="list-inline m-0">
+                <li class="list-inline-item"><a target="_blank" title="Documento-Assinado-2025-12-08" href="/Siscam/Documentos?handler=Arquivo&amp;id=125327"><span class="fa-2x fa-icon-ext" data-extension="pdf" aria-hidden="true"></span></a></li>
+                <li class="list-inline-item"><a target="_blank" title="947remessa" href="/Siscam/Documentos?handler=Arquivo&amp;id=125747"><span class="fa-2x fa-icon-ext" data-extension="pdf" aria-hidden="true"></span></a></li>
+    </ul>
+
+					</div>
+				</div>
+
+				
+<div class="row">
+    
+
+    <p class="col-md">
+        <strong>Data:</strong>
+        08/12/2025
+    </p>
+
+
+        <p class="col-md">
+            <strong>Protocolo:</strong>
+            2916/2025
+        </p>
+
+    
+</div>
+
+
+
+<div class="row">
+    
+
+    <p class="col-md">
+        <strong>Regime:</strong>
+        Ordin&#xE1;rio
+    </p>
+
+    
+
+    
+
+    <p class="col-md">
+        <strong>Situa&#xE7;&#xE3;o:</strong>
+        Encaminhado (a) 
+    </p>
+</div>
+
+<p class="text-justify">
+    <strong>Assunto:</strong>
+    Retorno das aulas de alfabetiza&#xE7;&#xE3;o de jovens e adultos no munic&#xED;pio.
+</p>
+
+
+
+
+		<p>
+			<strong>Autor: </strong>
+Diego Fabiano de Oliveira (Diego)		</p>
+
+
+
+
+				<p>
+					<strong>Documentos Relacionados:</strong>
+						<a title="Resposta N&#xBA; 1/2025" href="/Siscam/Documentos/Details?id=88463">Resposta N&#xBA; 1/2025</a>				</p>
+			</div>
+			<div class="data-list-item">
+				<div class="clearfix">
+					<h4 class="float-start">
+						<a href="/Siscam/Documentos/Details?id=87907&amp;grupoId=3">Indica&#xE7;&#xE3;o N&#xBA; 946/2025</a>
+					</h4>
+
+					<div class="float-end">
+						
+    <ul class="list-inline m-0">
+                <li class="list-inline-item"><a target="_blank" title="indicacao que seja realizado o projeto Trilha das meninas" href="/Siscam/Documentos?handler=Arquivo&amp;id=125295"><span class="fa-2x fa-icon-ext" data-extension="pdf" aria-hidden="true"></span></a></li>
+                <li class="list-inline-item"><a target="_blank" title="indicacao que seja realizado o projeto Trilha das meninas" href="/Siscam/Documentos?handler=Arquivo&amp;id=125307"><span class="fa-2x fa-icon-ext" data-extension="pdf" aria-hidden="true"></span></a></li>
+    </ul>
+
+					</div>
+				</div>
+
+				
+<div class="row">
+    
+
+    <p class="col-md">
+        <strong>Data:</strong>
+        08/12/2025
+    </p>
+
+
+        <p class="col-md">
+            <strong>Protocolo:</strong>
+            2915/2025
+        </p>
+
+    
+</div>
+
+
+
+<div class="row">
+    
+
+    <p class="col-md">
+        <strong>Regime:</strong>
+        Ordin&#xE1;rio
+    </p>
+
+    
+
+    
+
+    <p class="col-md">
+        <strong>Situa&#xE7;&#xE3;o:</strong>
+        Encaminhado (a) 
+    </p>
+</div>
+
+<p class="text-justify">
+    <strong>Assunto:</strong>
+    que seja realizado o projeto trilha das meninas.
+</p>
+
+
+
+
+		<p>
+			<strong>Autor: </strong>
+Paulo Cesar Morais de Oliveira (Paulo da Educa&#xE7;&#xE3;o)		</p>
+
+
+
+
+				<p>
+					<strong>Documentos Relacionados:</strong>
+						<a title="Resposta N&#xBA; 1/2026" href="/Siscam/Documentos/Details?id=92917">Resposta N&#xBA; 1/2026</a>				</p>
+			</div>
+			<div class="data-list-item">
+				<div class="clearfix">
+					<h4 class="float-start">
+						<a href="/Siscam/Documentos/Details?id=87903&amp;grupoId=3">Indica&#xE7;&#xE3;o N&#xBA; 945/2025</a>
+					</h4>
+
+					<div class="float-end">
+						
+    <ul class="list-inline m-0">
+                <li class="list-inline-item"><a target="_blank" title="Documento-Assinado-2025-12-08" href="/Siscam/Documentos?handler=Arquivo&amp;id=125279"><span class="fa-2x fa-icon-ext" data-extension="pdf" aria-hidden="true"></span></a></li>
+                <li class="list-inline-item"><a target="_blank" title="945remessa" href="/Siscam/Documentos?handler=Arquivo&amp;id=125739"><span class="fa-2x fa-icon-ext" data-extension="pdf" aria-hidden="true"></span></a></li>
+    </ul>
+
+					</div>
+				</div>
+
+				
+<div class="row">
+    
+
+    <p class="col-md">
+        <strong>Data:</strong>
+        08/12/2025
+    </p>
+
+
+        <p class="col-md">
+            <strong>Protocolo:</strong>
+            2914/2025
+        </p>
+
+    
+</div>
+
+
+
+<div class="row">
+    
+
+    <p class="col-md">
+        <strong>Regime:</strong>
+        Ordin&#xE1;rio
+    </p>
+
+    
+
+    
+
+    <p class="col-md">
+        <strong>Situa&#xE7;&#xE3;o:</strong>
+        Encaminhado (a) 
+    </p>
+</div>
+
+<p class="text-justify">
+    <strong>Assunto:</strong>
+    melhoria e refor&#xE7;o da sinaliza&#xE7;&#xE3;o de solo na Avenida Aristeu Marciano, no Distrito Industrial.
+</p>
+
+
+
+
+		<p>
+			<strong>Autor: </strong>
+Jos&#xE9; Antonio Br&#xE1;s da Silva (Rapos&#xE3;o)		</p>
+
+
+
+
+				<p>
+					<strong>Documentos Relacionados:</strong>
+						<a title="Resposta N&#xBA; 1/2025" href="/Siscam/Documentos/Details?id=88459">Resposta N&#xBA; 1/2025</a>				</p>
+			</div>
+			<div class="data-list-item">
+				<div class="clearfix">
+					<h4 class="float-start">
+						<a href="/Siscam/Documentos/Details?id=87899&amp;grupoId=3">Indica&#xE7;&#xE3;o N&#xBA; 944/2025</a>
+					</h4>
+
+					<div class="float-end">
+						
+    <ul class="list-inline m-0">
+                <li class="list-inline-item"><a target="_blank" title="Documento-Assinado-2025-12-08" href="/Siscam/Documentos?handler=Arquivo&amp;id=125283"><span class="fa-2x fa-icon-ext" data-extension="pdf" aria-hidden="true"></span></a></li>
+                <li class="list-inline-item"><a target="_blank" title="944remessa" href="/Siscam/Documentos?handler=Arquivo&amp;id=125735"><span class="fa-2x fa-icon-ext" data-extension="pdf" aria-hidden="true"></span></a></li>
+    </ul>
+
+					</div>
+				</div>
+
+				
+<div class="row">
+    
+
+    <p class="col-md">
+        <strong>Data:</strong>
+        08/12/2025
+    </p>
+
+
+        <p class="col-md">
+            <strong>Protocolo:</strong>
+            2913/2025
+        </p>
+
+    
+</div>
+
+
+
+<div class="row">
+    
+
+    <p class="col-md">
+        <strong>Regime:</strong>
+        Ordin&#xE1;rio
+    </p>
+
+    
+
+    
+
+    <p class="col-md">
+        <strong>Situa&#xE7;&#xE3;o:</strong>
+        Encaminhado (a) 
+    </p>
+</div>
+
+<p class="text-justify">
+    <strong>Assunto:</strong>
+    reparo da valeta que est&#xE1; afundando e formando um buraco pr&#xF3;ximo &#xE0; guia na Rua Francisco Ferreira, no Jardim Cordeiro III.
+</p>
+
+
+
+
+		<p>
+			<strong>Autor: </strong>
+Jos&#xE9; Antonio Br&#xE1;s da Silva (Rapos&#xE3;o)		</p>
+
+
+
+
+				<p>
+					<strong>Documentos Relacionados:</strong>
+						<a title="Resposta N&#xBA; 1/2026" href="/Siscam/Documentos/Details?id=91622">Resposta N&#xBA; 1/2026</a>				</p>
+			</div>
+			<div class="data-list-item">
+				<div class="clearfix">
+					<h4 class="float-start">
+						<a href="/Siscam/Documentos/Details?id=87895&amp;grupoId=3">Indica&#xE7;&#xE3;o N&#xBA; 943/2025</a>
+					</h4>
+
+					<div class="float-end">
+						
+    <ul class="list-inline m-0">
+                <li class="list-inline-item"><a target="_blank" title="pintura de solo nos PARE do bairro Jardim Parati" href="/Siscam/Documentos?handler=Arquivo&amp;id=125299"><span class="fa-2x fa-icon-ext" data-extension="pdf" aria-hidden="true"></span></a></li>
+                <li class="list-inline-item"><a target="_blank" title="pintura de solo nos PARE do bairro Jardim Parati" href="/Siscam/Documentos?handler=Arquivo&amp;id=125303"><span class="fa-2x fa-icon-ext" data-extension="pdf" aria-hidden="true"></span></a></li>
+    </ul>
+
+					</div>
+				</div>
+
+				
+<div class="row">
+    
+
+    <p class="col-md">
+        <strong>Data:</strong>
+        08/12/2025
+    </p>
+
+
+        <p class="col-md">
+            <strong>Protocolo:</strong>
+            2912/2025
+        </p>
+
+    
+</div>
+
+
+
+<div class="row">
+    
+
+    <p class="col-md">
+        <strong>Regime:</strong>
+        Ordin&#xE1;rio
+    </p>
+
+    
+
+    
+
+    <p class="col-md">
+        <strong>Situa&#xE7;&#xE3;o:</strong>
+        Encaminhado (a) 
+    </p>
+</div>
+
+<p class="text-justify">
+    <strong>Assunto:</strong>
+    pintura de solo nos PARE no bairro Jardim Parati
+</p>
+
+
+
+
+		<p>
+			<strong>Autor: </strong>
+Paulo Cesar Morais de Oliveira (Paulo da Educa&#xE7;&#xE3;o)		</p>
+
+
+
+
+				<p>
+					<strong>Documentos Relacionados:</strong>
+						<a title="Resposta N&#xBA; 1/2025" href="/Siscam/Documentos/Details?id=88455">Resposta N&#xBA; 1/2025</a>				</p>
+			</div>
+	</div>
+	
+<p class="text-center d-xs-block d-sm-block d-md-none">
+957 registros encontrados</p>
+
+    <nav aria-label="Paginação" class="d-print-none d-flex flex-column flex-md-row justify-content-center align-items-center gap-3">
+        <ul class="pagination mb-0">
+            <li class="page-item disabled">
+                <a class="page-link" href="/siscam/Documentos?Pesquisa=Avancada&amp;GrupoId=3&amp;TipoId=40&amp;Ano=2025&amp;Numeracao=Documento&amp;Ordenacao=3&amp;ItemsPerPage=15&amp;NoTexto=false&amp;CurrentPage=1" aria-label="First" title="Primeira página">
+                    <span aria-hidden="true">&laquo;</span>
+                </a>
+            </li>
+            <li class="page-item disabled">
+                <a class="page-link" href="javascript: void(0);" aria-label="Previous" title="Página anterior">
+                    <span aria-hidden="true">&lsaquo;</span>
+                </a>
+            </li>
+
+                <li class="page-item active"><a class="page-link" href="javascript: void(0);">1</a></li>
+                <li class="page-item"><a class="page-link" href="/siscam/Documentos?Pesquisa=Avancada&amp;GrupoId=3&amp;TipoId=40&amp;Ano=2025&amp;Numeracao=Documento&amp;Ordenacao=3&amp;ItemsPerPage=15&amp;NoTexto=false&amp;CurrentPage=2">2</a></li>
+                <li class="page-item"><a class="page-link" href="/siscam/Documentos?Pesquisa=Avancada&amp;GrupoId=3&amp;TipoId=40&amp;Ano=2025&amp;Numeracao=Documento&amp;Ordenacao=3&amp;ItemsPerPage=15&amp;NoTexto=false&amp;CurrentPage=3">3</a></li>
+                <li class="page-item"><a class="page-link" href="/siscam/Documentos?Pesquisa=Avancada&amp;GrupoId=3&amp;TipoId=40&amp;Ano=2025&amp;Numeracao=Documento&amp;Ordenacao=3&amp;ItemsPerPage=15&amp;NoTexto=false&amp;CurrentPage=4">4</a></li>
+                <li class="page-item"><a class="page-link" href="/siscam/Documentos?Pesquisa=Avancada&amp;GrupoId=3&amp;TipoId=40&amp;Ano=2025&amp;Numeracao=Documento&amp;Ordenacao=3&amp;ItemsPerPage=15&amp;NoTexto=false&amp;CurrentPage=5">5</a></li>
+                <li class="page-item"><a class="page-link" href="/siscam/Documentos?Pesquisa=Avancada&amp;GrupoId=3&amp;TipoId=40&amp;Ano=2025&amp;Numeracao=Documento&amp;Ordenacao=3&amp;ItemsPerPage=15&amp;NoTexto=false&amp;CurrentPage=6">6</a></li>
+                <li class="page-item"><a class="page-link" href="/siscam/Documentos?Pesquisa=Avancada&amp;GrupoId=3&amp;TipoId=40&amp;Ano=2025&amp;Numeracao=Documento&amp;Ordenacao=3&amp;ItemsPerPage=15&amp;NoTexto=false&amp;CurrentPage=7">7</a></li>
+            <li class="page-item">
+                <a class="page-link" href="/siscam/Documentos?Pesquisa=Avancada&amp;GrupoId=3&amp;TipoId=40&amp;Ano=2025&amp;Numeracao=Documento&amp;Ordenacao=3&amp;ItemsPerPage=15&amp;NoTexto=false&amp;CurrentPage=2" aria-label="Next" title="Próxima Página">
+                    <span aria-hidden="true">&rsaquo;</span>
+                </a>
+            </li>
+            <li class="page-item">
+                <a class="page-link" href="/siscam/Documentos?Pesquisa=Avancada&amp;GrupoId=3&amp;TipoId=40&amp;Ano=2025&amp;Numeracao=Documento&amp;Ordenacao=3&amp;ItemsPerPage=15&amp;NoTexto=false&amp;CurrentPage=64" aria-label="Next" title="Última Página">
+                    <span aria-hidden="true">&raquo;</span>
+                </a>
+            </li>
+        </ul>
+
+        <p class="d-none d-md-block mt-md-3">
+957 registros encontrados        </p>
+    </nav>
+
+
+
+        </div>
+    </main>
+
+    <script>document.write("<div vw class=\"enabled\"><div vw-access-button class=\"active\"></div><div vw-plugin-wrapper><div class=\"vw-plugin-top-wrapper\"></div></div></div><script async src=\"https://vlibras.gov.br/app/vlibras-plugin.js\" onload=\"new window.VLibras.Widget('https://vlibras.gov.br/app')\"><\/script>");</script>
+    <!-- FontAwesome (ícones sociais) -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+
+
+    <footer class="site-footer" id="rodape" role="contentinfo">
+        <div class="site-footer-decoration" aria-hidden="true"></div>
+        <div class="site-footer-top-accent" aria-hidden="true"></div>
+        <div class="site-footer-inner py-4 py-lg-5 pb-4">
+            <div class="container-xxl px-3 px-sm-4">
+                <div class="row g-4 g-lg-5 align-items-start">
+                    <div class="col-12 col-lg-5 mb-2 mb-lg-0">
+                        <div class="site-footer-inst-panel">
+                        <div class="site-footer-brand mb-3 mb-lg-4">
+                            <h2 class="site-footer-title h4 fw-bold mb-2 text-uppercase lh-sm">Câmara Municipal de Cordeirópolis</h2>
+                            <p class="site-footer-tagline mb-0 small">
+                                Edifício &quot;Dr. Cássio de Freitas Levy&quot;<br>
+                                <span class="fw-semibold text-uppercase" style="letter-spacing:.06em;">Estado de São Paulo</span>
+                            </p>
+                        </div>
+
+                        <ul class="list-unstyled site-footer-contact small mb-3 mb-lg-4">
+                            <li class="d-flex gap-2 gap-sm-3 mb-3">
+                                <span class="site-footer-icon" aria-hidden="true"><i class="fa-regular fa-clock"></i></span>
+                                <span>Horário de funcionamento: 08h00 &#xE0;s 17h, nos dias &#xFA;teis.</span>
+                            </li>
+                                <li class="d-flex gap-2 gap-sm-3 mb-3">
+                                    <span class="site-footer-icon" aria-hidden="true">
+                                        <i class="fa-regular fa-envelope"></i>
+                                    </span>
+
+                                    <div class="d-flex flex-column">
+                                            <p class="mb-1">
+                                                E-mail:
+                                                <a href="mailto:comunica&#xE7;&#xE3;o@camaracordeiropolis.sp.gov.br" class="site-footer-link">
+                                                    comunica&#xE7;&#xE3;o@camaracordeiropolis.sp.gov.br
+                                                </a>
+                                            </p>
+
+                                            <p class="mb-1">
+                                                <a href="mailto:compras@camaracordeiropolis.sp.gov.br" class="site-footer-link">
+                                                    compras@camaracordeiropolis.sp.gov.br
+                                                </a>
+                                            </p>
+
+                                            <p class="mb-1">
+                                                <a href="mailto:secretaria@camaracordeiropolis.sp.gov.br" class="site-footer-link">
+                                                    secretaria@camaracordeiropolis.sp.gov.br
+                                                </a>
+                                            </p>
+                                    </div>
+                                </li>
+                            <li class="d-flex gap-2 gap-sm-3 mb-3">
+                                <span class="site-footer-icon" aria-hidden="true"><i class="fa-solid fa-phone"></i></span>
+                                <span>Telefone: (19) 3546 9090</span>
+                            </li>
+                            <li class="d-flex gap-2 gap-sm-3 mb-3">
+                                <span class="site-footer-icon" aria-hidden="true"><i class="fa-solid fa-location-dot"></i></span>
+                                <span>
+                                    Rua: Carlos Gomes, 999 — CEP 13490-086<br>
+                                    Jardim Jafet — Cordeir&#xF3;polis
+                                </span>
+                            </li>
+                            <li class="d-flex gap-2 gap-sm-3">
+                                <span class="site-footer-icon" aria-hidden="true"><i class="fa-solid fa-building-columns"></i></span>
+                                <span>CNPJ: 00.600.371/0001-04</span>
+                            </li>
+                        </ul>
+
+                        <div class="site-footer-social pt-1">
+                            <p class="small text-uppercase fw-semibold mb-2 site-footer-social-label">Siga-nos</p>
+                            <div class="d-flex gap-3 fs-4">
+                                <a href="https://www.instagram.com/camaradecordeiropolis/" target="_blank" rel="noopener noreferrer" class="site-footer-social-link" aria-label="Instagram">
+                                    <i class="fab fa-instagram" aria-hidden="true"></i>
+                                </a>
+                                <a href="https://web.facebook.com/camaramunicipaldecordeiropolis/?_rdc=1&amp;_rdr" target="_blank" rel="noopener noreferrer" class="site-footer-social-link" aria-label="Facebook">
+                                    <i class="fab fa-facebook-f" aria-hidden="true"></i>
+                                </a>
+                                <a href="https://www.youtube.com/@camaracordeiropolis" target="_blank" rel="noopener noreferrer" class="site-footer-social-link" aria-label="YouTube">
+                                    <i class="fab fa-youtube" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-lg-7">
+                        <nav class="site-footer-map-panel" aria-label="Mapa do site">
+                            <div class="site-footer-map-toolbar d-flex flex-column flex-sm-row flex-wrap justify-content-between align-items-stretch align-items-sm-center gap-2 mb-3 pb-2 border-bottom border-secondary border-opacity-25">
+                                <h2 class="site-footer-map-title h5 fw-bold mb-0 d-flex align-items-center gap-2">
+                                    <i class="fa-solid fa-sitemap site-footer-map-ico" aria-hidden="true"></i>
+                                    Mapa do site
+                                </h2>
+                                <a class="btn btn-sm site-footer-map-btn align-self-stretch align-self-sm-auto" href="">Página completa</a>
+                            </div>
+                            <div class="row row-cols-1 row-cols-sm-2 row-cols-xl-3 g-3 g-lg-4">
+                                    <div class="col">
+                                        <h3 class="site-footer-map-heading">A C&#xE2;mara</h3>
+                                        <ul class="list-unstyled site-footer-map-links">
+                                                <li>
+                                                    <a href="/galerias">Galeria de fotos</a>
+                                                </li>
+                                                <li>
+                                                    <a href="/vereadores?tab=mesa">Mesa diretora</a>
+                                                </li>
+                                                <li>
+                                                    <a href="/Paginas/Details/398">Hist&#xF3;ria da C&#xE2;mara</a>
+                                                </li>
+                                                <li>
+                                                    <a href="/vereadores?tab=vereadores">Vereadores</a>
+                                                </li>
+                                                <li>
+                                                    <a href="/Paginas/Details/1">Localiza&#xE7;&#xE3;o</a>
+                                                </li>
+                                                <li>
+                                                    <a href="/ContasPublicas">Presta&#xE7;&#xE3;o de contas</a>
+                                                </li>
+                                                <li>
+                                                    <a href="/Paginas/Details/349">Estrutura Funcional</a>
+                                                </li>
+                                                <li>
+                                                    <a href="/vereadores?tab=comissoes">Comiss&#xF4;es</a>
+                                                </li>
+                                                <li>
+                                                    <a href="/Galerias/Details?id=415">Galeria de presidentes</a>
+                                                </li>
+                                                <li>
+                                                    <a href="/legislaturas">Legislatura</a>
+                                                </li>
+                                        </ul>
+                                    </div>
+                                    <div class="col">
+                                        <h3 class="site-footer-map-heading">Consultas</h3>
+                                        <ul class="list-unstyled site-footer-map-links">
+                                                <li>
+                                                    <a href="/siscam/Documentos?Pesquisa=Avancada&amp;ShowSearch=False&amp;GrupoId=1&amp;ItemsPerPage=10&amp;TipoId=26&amp;Numeracao=Documento&amp;NumeroSufixo=&amp;Ano=2025&amp;Data=&amp;Ementa=&amp;Observacoes=&amp;SituacaoId=&amp;TipoAutorId=&amp;AutorId=&amp;TipoIniciativaId=&amp;Ordenacao=3&amp;ItemsPerPage=15&amp;NoTexto=false">Atas</a>
+                                                </li>
+                                                <li>
+                                                    <a href="/siscam/Documentos?grupoId=4">Legisla&#xE7;&#xE3;o</a>
+                                                </li>
+                                                <li>
+                                                    <a href="/siscam/Documentos/Details?id=26615&amp;grupoId=4">Lei de Parcelamento do Solo</a>
+                                                </li>
+                                                <li>
+                                                    <a href="/Siscam/Documentos/Details?id=26996&amp;grupoId=4">Lei de zoneamento</a>
+                                                </li>
+                                                <li>
+                                                    <a href="https://camaracordeiropolis.sp.gov.br/Downloads/File?handler=Imagem&amp;id=1373">Lei Org&#xE2;nica</a>
+                                                </li>
+                                                <li>
+                                                    <a href="https://leismunicipais.com.br/camara/sp/cordeiropolis">Leis municipais</a>
+                                                </li>
+                                                <li>
+                                                    <a href="https://www.camaracordeiropolis.sp.gov.br/siscam/Documentos?Pesquisa=Avancada&amp;ShowSearch=False&amp;GrupoId=1&amp;ItemsPerPage=10&amp;TipoId=27&amp;Numeracao=Documento&amp;NumeroSufixo=&amp;Ano=&amp;Data=&amp;Ementa=&amp;Observacoes=&amp;SituacaoId=&amp;TipoAutorId=&amp;AutorId=&amp;TipoIniciativaId=&amp;Ordenacao=3&amp;ItemsPerPage=15&amp;NoTexto=false">Pautas</a>
+                                                </li>
+                                                <li>
+                                                    <a href="/siscam/Documentos/Details?id=26994&amp;grupoId=4">Plano diretor</a>
+                                                </li>
+                                                <li>
+                                                    <a href="/Siscam/Documentos/Details?handler=Arquivo&amp;id=121964">Regimento interno</a>
+                                                </li>
+                                                <li>
+                                                    <a href="/siscam/Documentos?grupoId=3">Proposituras</a>
+                                                </li>
+                                                <li>
+                                                    <a href="/Siscam/Reunioes?tipoId=1">Sess&#xF5;es</a>
+                                                </li>
+                                                <li>
+                                                    <a href="/siscam/Documentos?Pesquisa=Avancada&amp;ShowSearch=False&amp;GrupoId=1&amp;ItemsPerPage=10&amp;TipoId=26&amp;Numeracao=Documento&amp;NumeroSufixo=&amp;Ano=2025&amp;Data=&amp;Ementa=&amp;Observacoes=&amp;SituacaoId=&amp;TipoAutorId=&amp;AutorId=&amp;TipoIniciativaId=&amp;Ordenacao=3&amp;ItemsPerPage=15&amp;NoTexto=false">Documentos administrativos</a>
+                                                </li>
+                                        </ul>
+                                    </div>
+                                    <div class="col">
+                                        <h3 class="site-footer-map-heading">Transpar&#xEA;ncia</h3>
+                                        <ul class="list-unstyled site-footer-map-links">
+                                                <li>
+                                                    <a href="https://leideacesso.etransparencia.com.br/cordeiropolis.camara.sp/TDAPortalClient.aspx?417">Transpar&#xEA;ncia</a>
+                                                </li>
+                                                <li>
+                                                    <a href="/Downloads/Anos?tipoId=273">Concursos P&#xFA;blicos</a>
+                                                </li>
+                                                <li>
+                                                    <a href="/ContasPublicas/Anos?tipoId=2">Controle interno</a>
+                                                </li>
+                                                <li>
+                                                    <a href="https://www.camaracordeiropolis.sp.gov.br/ContasPublicas/Anos?tipoId=13">Relat&#xF3;rio de Obras</a>
+                                                </li>
+                                                <li>
+                                                    <a href="/Paginas/Details/340">Perguntas Frequentes</a>
+                                                </li>
+                                                <li>
+                                                    <a href="https://camaracordeiropolis.controleviagens.sinoinformatica.com.br/ViagemConsulta">Uso do carro</a>
+                                                </li>
+                                                <li>
+                                                    <a href="https://www.camaracordeiropolis.sp.gov.br/Paginas/Details/435">LGPD</a>
+                                                </li>
+                                                <li>
+                                                    <a href="/Licitacao">Licita&#xE7;&#xE3;o</a>
+                                                </li>
+                                                <li>
+                                                    <a href="https://transparencia.tce.sp.gov.br/municipio/cordeiropolis"> Portal do Munic&#xED;pio -TCESP</a>
+                                                </li>
+                                                <li>
+                                                    <a href="https://pncp.gov.br/app/editais?q=C%C3%A2mara%20Municipal%20de%20Cordeir%C3%B3polis&amp;status=todos&amp;pagina=1">Dispensa</a>
+                                                </li>
+                                                <li>
+                                                    <a href="https://pncp.gov.br/app/pca?pagina=1&amp;q=camara%20cordeiropolis&amp;status=vigente">PCA</a>
+                                                </li>
+                                                <li>
+                                                    <a href="/ContasPublicas">Contas Publicas</a>
+                                                </li>
+                                        </ul>
+                                    </div>
+                                    <div class="col">
+                                        <h3 class="site-footer-map-heading">Servi&#xE7;os</h3>
+                                        <ul class="list-unstyled site-footer-map-links">
+                                                <li>
+                                                    <a href="/Mapa">Mapa do site</a>
+                                                </li>
+                                                <li>
+                                                    <a href="http://201.77.124.208:8079/Sino.Workflow/Home/Login">Sino.Siave</a>
+                                                </li>
+                                                <li>
+                                                    <a href="http://201.77.124.208:8079/Sino.Workflow/Home/Login">Sino.Workflow</a>
+                                                </li>
+                                        </ul>
+                                    </div>
+                                    <div class="col">
+                                        <h3 class="site-footer-map-heading">&#xC1;rea Restrita</h3>
+                                        <ul class="list-unstyled site-footer-map-links">
+                                                <li>
+                                                    <a href="https://portal.conam.com.br/rhcamaracordeiropolis/login.php">Holerite web</a>
+                                                </li>
+                                                <li>
+                                                    <a href="/admin">Painel administrativo</a>
+                                                </li>
+                                                <li>
+                                                    <a href="https://webmail.camaracordeiropolis.sp.gov.br/">Webmail</a>
+                                                </li>
+                                        </ul>
+                                    </div>
+                            </div>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="site-footer-bottom">
+            <div class="container-xxl py-3 px-3 px-sm-4">
+                <div class="site-footer-bottom-inner d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 gap-md-3 small text-center text-md-start">
+                    <p class="mb-0">&copy; 2026 Câmara Municipal de Cordeirópolis — Versão 1.0.1.152</p>
+                    <p class="mb-0">
+                        Desenvolvido por
+                        <a href="https://www.sinoinformatica.com.br"
+                           class="link-light fw-semibold text-decoration-none"
+                           target="_blank"
+                           rel="noopener noreferrer">Sino Informática</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+   
+    <script>
+        window.toggleAcessibilidade = function () {
+            const menu = document.querySelector('.acessibilidade-opcoes');
+            if (!menu) return;
+
+            menu.classList.toggle('aberto');
+        };
+    </script>
+
+    <script>
+        window.toggleInfoSite = function () {
+            const info = document.querySelector('.info-site-mobile');
+            if (!info) return;
+
+            info.classList.toggle('aberto');
+        };
+    </script>
+
+
+    <script>
+        (function () {
+
+            // Substitua pela sua chave API
+            var apiKey = '2f70d6ee9d2863874deadf461b147f40';
+            var city = 'Cordeiropolis';
+            var url = `https://api.openweathermap.org/data/2.5/weather?q=${city}&units=metric&lang=pt_br&appid=${apiKey}`;
+
+            // Função para pegar o clima
+            fetch(url)
+                .then(response => response.json())
+                .then(data => {
+                    // Acessar os dados do clima
+                    var temp = Math.round(data.main.temp); // Arredonda para o número inteiro mais próximo
+                    var condition = data.weather[0].description;
+                    var iconCode = data.weather[0].icon;
+
+                    // Atualizar o conteúdo da página
+                    document.getElementById('tempValue').textContent = `${temp}°C`; // Adiciona "°C"
+                    document.getElementById('conditionDescription').textContent = condition;
+
+                    var iconUrl = "https://openweathermap.org/img/wn/" + iconCode + "%402x.png";
+                    document.getElementById('weatherIcon').src = iconUrl;
+                })
+                .catch(error => console.error('Erro ao carregar as informações do clima', error));
+
+
+            const STEP = 2; // tamanho em px por incremento
+            const MIN = 10;
+            const MAX = 30;
+
+            // Seleciona itens em px e rem
+            const elements = document.querySelectorAll("body *");
+
+            function getCurrentSize(el) {
+                const style = window.getComputedStyle(el);
+                const size = parseFloat(style.fontSize);
+                return size;
+            }
+
+            function changeFont(delta) {
+                elements.forEach(el => {
+                    const current = getCurrentSize(el);
+                    const newSize = current + delta;
+
+                    if (newSize >= MIN && newSize <= MAX) {
+                        el.style.fontSize = newSize + "px";
+                    }
+                });
+
+                localStorage.setItem("fontSizeDelta", (parseInt(localStorage.getItem("fontSizeDelta") || 0) + delta));
+            }
+
+            // Aumentar
+            window.AumentarFonte = function () {
+                changeFont(STEP);
+            }
+
+            // Diminuir
+            window.DiminuirFonte = function () {
+                changeFont(-STEP);
+            }
+
+            // Reset
+            window.ResetarFonte = function () {
+                elements.forEach(el => el.style.fontSize = null);
+                localStorage.removeItem("fontSizeDelta");
+            };
+
+            // Aplicar ao carregar (persistência)
+            const saved = parseInt(localStorage.getItem("fontSizeDelta") || 0);
+            if (saved !== 0) changeFont(saved);
+        })();
+    </script>
+
+    
+    
+        <script src="/Sistema/js/site.min.js?v=pt7qmurq3yEQ_YnF5cUVY-XRrR8_taMPy7vXKiU5PR8"></script>
+        <script src="/js/site.js?v=6vplK_tyoSSndFK6NUdn-ZNXtG-0jSOsXOemQKue0o0"></script>
+    
+
+
+      <style>
+            /* Links simples */
+            .mobile-link {
+                display: block;
+                padding: 12px 10px;
+                font-size: 1.1rem;
+                color: #fff;
+                text-decoration: none;
+                border-bottom: 1px solid rgba(255,255,255,0.1);
+            }
+
+                .mobile-link:hover {
+                    background: rgba(255,255,255,0.1);
+                }
+
+            /* Botão principal do accordion */
+            .mobile-accordion-btn {
+                background: transparent !important;
+                color: #fff !important;
+                font-size: 1.1rem;
+                padding: 12px 10px;
+                border-bottom: 1px solid rgba(255,255,255,0.15);
+            }
+
+            /* Submenu */
+            .mobile-sublink {
+                display: block;
+                padding: 10px 20px;
+                font-size: 1rem;
+                color: #eaeaea;
+                text-decoration: none;
+                background: rgba(0,0,0,0.1);
+                border-bottom: 1px solid rgba(255,255,255,0.05);
+            }
+
+                .mobile-sublink:hover {
+                    background: rgba(255,255,255,0.12);
+                }
+
+            /* Remove a seta branca feia do bootstrap */
+            .accordion-button::after {
+                filter: invert(1);
+            }
+
+            /* Rodapé — azuis institucionais (alinhado ao #063a7d dos cards / vereadores) */
+            .site-footer {
+                --camara-azul: #063a7d;
+                --camara-azul-claro: #3b82f6;
+                --camara-azul-suave: #60a5fa;
+                --camara-azul-ice: #93c5fd;
+                /* Coluna esquerda: tons “gelo/azul ardósia”, sem branco puro */
+                --footer-titulo: #e8eef9;
+                --footer-texto: #c5d5e9;
+                --footer-texto-suave: #9eb8d9;
+                position: relative;
+                overflow: hidden;
+                background-color: var(--marca, #2c2f50);
+                flex-shrink: 0;
+                width: 100%;
+                color: var(--footer-texto);
+            }
+
+            .site-footer-top-accent {
+                position: relative;
+                z-index: 3;
+                height: 5px;
+                background: linear-gradient(90deg,
+                    var(--camara-azul) 0%,
+                    #1d4ed8 22%,
+                    var(--camara-azul-suave) 50%,
+                    #1d4ed8 78%,
+                    var(--camara-azul) 100%);
+                box-shadow: 0 1px 0 rgba(255, 255, 255, 0.12);
+            }
+
+            .site-footer-decoration {
+                position: absolute;
+                left: 0;
+                top: 0;
+                right: 0;
+                bottom: 0;
+                z-index: 0;
+                pointer-events: none;
+                background-color: #172554;
+                background-image:
+                    url('/images/site-footer-atmosphere.svg'),
+                    radial-gradient(ellipse 110% 85% at 8% 15%, rgba(6, 58, 125, 0.45) 0%, transparent 52%),
+                    radial-gradient(ellipse 90% 70% at 92% 75%, rgba(37, 99, 235, 0.22) 0%, transparent 48%),
+                    radial-gradient(ellipse 70% 50% at 50% 100%, rgba(6, 58, 125, 0.35) 0%, transparent 55%),
+                    linear-gradient(168deg,
+                        rgba(22, 36, 86, 0.92) 0%,
+                        rgba(44, 47, 80, 0.88) 38%,
+                        rgba(6, 58, 125, 0.28) 100%);
+                background-size: cover, auto, auto, auto, auto;
+                background-position: center 35%, center, center, center, center;
+                background-repeat: no-repeat, no-repeat, no-repeat, no-repeat, no-repeat;
+            }
+
+            .site-footer-inner,
+            .site-footer-bottom {
+                position: relative;
+                z-index: 2;
+            }
+
+            /* Painel escuro: texto legível sobre o fundo claro do SVG */
+            .site-footer-inst-panel {
+                background: linear-gradient(168deg, rgba(15, 23, 42, 0.96) 0%, rgba(30, 41, 72, 0.94) 45%, rgba(15, 23, 42, 0.97) 100%);
+                border: 1px solid rgba(96, 165, 250, 0.28);
+                border-left: 4px solid var(--camara-azul);
+                border-radius: 14px;
+                padding: 1.35rem 1.35rem 1.5rem;
+                box-shadow:
+                    0 12px 40px rgba(0, 0, 0, 0.35),
+                    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+                backdrop-filter: blur(14px);
+                -webkit-backdrop-filter: blur(14px);
+            }
+
+            .site-footer-brand {
+                padding-left: 0;
+                margin-left: 0;
+            }
+
+            .site-footer-inst-panel .site-footer-title {
+                color: #f8fafc;
+                letter-spacing: 0.02em;
+                text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+            }
+
+            .site-footer-inst-panel .site-footer-tagline {
+                color: #cbd5e1;
+                line-height: 1.6;
+            }
+
+                .site-footer-inst-panel .site-footer-tagline .fw-semibold {
+                    color: var(--camara-azul-ice);
+                    opacity: 1;
+                }
+
+            .site-footer-contact {
+                line-height: 1.55;
+                word-break: break-word;
+            }
+
+            .site-footer-inst-panel .site-footer-contact li > span:not(.site-footer-icon) {
+                color: #e2e8f0;
+            }
+
+            .site-footer-icon {
+                color: var(--camara-azul-suave);
+                width: 1.35rem;
+                flex-shrink: 0;
+                text-align: center;
+                margin-top: 2px;
+                filter: drop-shadow(0 0 8px rgba(96, 165, 250, 0.25));
+            }
+
+            .site-footer-inst-panel .site-footer-link {
+                color: #7dd3fc !important;
+                font-weight: 600;
+                text-decoration: underline;
+                text-underline-offset: 3px;
+            }
+
+                .site-footer-inst-panel .site-footer-link:hover {
+                    color: #fff !important;
+                }
+
+            .site-footer-inst-panel .site-footer-social-label {
+                color: #94a3b8;
+                letter-spacing: 0.08em;
+            }
+
+            .site-footer-inst-panel .site-footer-social-link {
+                color: #f1f5f9;
+                transition: color 0.2s ease, transform 0.2s ease;
+            }
+
+                .site-footer-inst-panel .site-footer-social-link:hover {
+                    color: var(--camara-azul-suave);
+                    transform: translateY(-2px);
+                }
+
+            .site-footer-map-title {
+                color: var(--footer-titulo);
+            }
+
+            .site-footer-map-ico {
+                color: #93c5fd;
+            }
+
+            .site-footer-map-btn {
+                color: #f8fafc !important;
+                border: 1px solid rgba(148, 163, 184, 0.55) !important;
+                background: rgba(15, 23, 42, 0.55) !important;
+                font-weight: 600;
+            }
+
+                .site-footer-map-btn:hover {
+                    background: rgba(15, 23, 42, 0.85) !important;
+                    border-color: #cbd5e1 !important;
+                    color: #fff !important;
+                }
+
+            .site-footer-map-panel {
+                background: linear-gradient(160deg, rgba(30, 41, 59, 0.72) 0%, rgba(15, 23, 42, 0.92) 100%);
+                border-radius: 14px;
+                padding: 1.35rem 1.5rem 1.5rem;
+                border: 1px solid rgba(148, 163, 184, 0.35);
+                height: 100%;
+                box-shadow:
+                    inset 0 1px 0 rgba(255, 255, 255, 0.07),
+                    0 8px 32px rgba(2, 6, 23, 0.35);
+                backdrop-filter: blur(10px);
+                -webkit-backdrop-filter: blur(10px);
+            }
+
+            .site-footer-map-heading {
+                color: #60a5fa;
+                font-weight: 700;
+                font-size: 0.72rem;
+                text-transform: uppercase;
+                letter-spacing: 0.08em;
+                margin-bottom: 0.5rem;
+            }
+
+            .site-footer-map-links {
+                margin: 0;
+                padding: 0;
+            }
+
+                .site-footer-map-links li {
+                    margin-bottom: 0.35rem;
+                }
+
+                .site-footer-map-links a {
+                    color: #f1f5f9;
+                    text-decoration: none;
+                    font-size: 0.9rem;
+                    line-height: 1.4;
+                    display: inline-block;
+                    transition: color 0.2s ease, padding-left 0.2s ease;
+                }
+
+                    .site-footer-map-links a:hover {
+                        color: #bfdbfe;
+                        padding-left: 4px;
+                    }
+
+            .site-footer-bottom {
+                background: linear-gradient(180deg, rgba(6, 58, 125, 0.2) 0%, rgba(0, 0, 0, 0.35) 100%);
+                border-top: 1px solid rgba(96, 165, 250, 0.2);
+            }
+
+            .site-footer-bottom-inner {
+                color: var(--footer-texto-suave);
+            }
+
+                .site-footer-bottom-inner a {
+                    color: var(--camara-azul-ice);
+                }
+
+                .site-footer-bottom-inner a:hover {
+                    color: #f0f9ff;
+                    text-decoration: underline !important;
+                }
+
+            /* Rodapé — ajustes responsivos */
+            @media (max-width: 991.98px) {
+                .site-footer-inst-panel {
+                    border-left: none;
+                    border-top: 4px solid var(--camara-azul);
+                    padding-top: 1.25rem;
+                }
+
+                .site-footer-inst-panel .site-footer-title {
+                    font-size: 1.1rem;
+                }
+
+                .site-footer-map-panel {
+                    padding: 1.1rem 1.15rem 1.25rem;
+                }
+
+                .site-footer-map-toolbar {
+                    text-align: center;
+                }
+
+                .site-footer-map-title {
+                    justify-content: center;
+                    width: 100%;
+                }
+            }
+
+            @media (max-width: 575.98px) {
+                .site-footer-icon {
+                    margin-top: 4px;
+                }
+
+                .site-footer-contact li {
+                    font-size: 0.9rem;
+                }
+
+                .site-footer-bottom-inner {
+                    font-size: 0.8rem;
+                }
+            }
+
+            .footer-links a {
+                color: #ffffff;
+                opacity: 0.7;
+                transition: 0.3s;
+                text-decoration: none;
+            }
+
+                .footer-links a:hover {
+                    opacity: 1;
+                    padding-left: 4px;
+                }
+
+        </style>
+</body>
+</html>

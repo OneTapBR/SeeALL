@@ -26,6 +26,7 @@ Sem programar. Você precisa de uma conta no GitHub e do endereço do sistema le
 | Sistema | Como reconhecer |
 |---|---|
 | **SISCAM** (SINO Informática) | endereço como `suacidade.siscam.com.br`; rodapé com "SINO Informática" |
+| **SISCAM, versão nova** (SINO Informática) | embutido no site da câmara, endereço como `camarasuacidade.sp.gov.br/siscam/Documentos` |
 | **SAPL** (Interlegis) | endereço como `sapl.suacidade.uf.leg.br` |
 
 **1. Copie o projeto.** Nesta página, clique em **Use this template → Create a new repository**. Dê um nome (ex.: `radar-minhacidade`), deixe **Public** e confirme.
@@ -57,6 +58,9 @@ Daí em diante ele se atualiza sozinho todo dia às 06:17. O mesmo passo a passo
 | Cidade | Sistema | Site |
 |---|---|---|
 | Rio Claro-SP | SISCAM | https://onetapbr.github.io/SeeALL/ |
+| Limeira-SP | SISCAM | https://onetapbr.github.io/radar-limeira/ |
+| Santa Gertrudes-SP | SISCAM | https://onetapbr.github.io/radar-santa-gertrudes/ |
+| Cordeirópolis-SP | SISCAM (versão nova) | https://onetapbr.github.io/radar-cordeiropolis/ |
 
 Publicou o da sua cidade? Abra uma issue ou um pull request acrescentando uma linha aqui.
 
@@ -76,11 +80,12 @@ scraper/
   presenca_ata.py      lê lista de presença de ata em PDF (pdfplumber)
   fontes/base.py       interface comum e formato dos dados
   fontes/siscam.py     adaptador SISCAM (lê as páginas de pesquisa)
+  fontes/siscam2.py    adaptador da versão nova do SISCAM, embutida no site da câmara
   fontes/sapl.py       adaptador SAPL (API REST)
 site/                  site estático: index.html, styles.css, app.js, como-fazer/
 dados/                 dados brutos por legislatura (versionados: o histórico mostra o que mudou a cada dia)
 tests/                 pytest com páginas e respostas de API reais salvas em tests/fixtures
-exemplos/              cidade.json de Rio Claro (SISCAM) e de Patos de Minas (SAPL)
+exemplos/              cidade.json de Rio Claro (SISCAM), Cordeirópolis (SISCAM novo) e Patos de Minas (SAPL)
 .github/workflows/     atualizar.yml (diário) e configurar.yml (uma vez)
 ```
 

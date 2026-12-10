@@ -6,7 +6,7 @@ from datetime import date, timedelta
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
-SISTEMAS = ("siscam", "sapl")
+SISTEMAS = ("siscam", "siscam2", "sapl")
 OBRIGATORIOS = ("nome", "uf", "sistema", "url_base", "slug", "titulo_site")
 
 

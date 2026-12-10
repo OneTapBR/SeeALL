@@ -1,0 +1,34 @@
+{
+  "nome": "Cordeirópolis",
+  "uf": "SP",
+  "slug": "cordeiropolis-sp",
+  "titulo_site": "Radar Cordeirópolis",
+  "sistema": "siscam2",
+  "url_base": "https://www.camaracordeiropolis.sp.gov.br/siscam",
+  "posse_inicial": "2025-01-01",
+  "dominio": "",
+  "codigos_tipos": {
+    "40": "Indicações",
+    "41": "Moções",
+    "36": "Projetos de Decreto Legislativo",
+    "34": "Projetos de Lei",
+    "33": "Projetos de Lei Complementar",
+    "37": "Projetos de Resolução",
+    "38": "Proposta de Emenda à Lei Orgânica",
+    "39": "Requerimentos"
+  },
+  "siscam2": {
+    "grupo": 3,
+    "tipo_veto": 31
+  },
+  "mesclar_autores": {},
+  "prazo_resposta_dias": 30,
+  "repositorio": "",
+  "tce_sp": "cordeiropolis",
+  "prefeito": {
+    "nome": "",
+    "partido": "",
+    "foto": ""
+  },
+  "subsidios": {}
+}

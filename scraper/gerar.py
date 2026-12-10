@@ -20,7 +20,9 @@ import config
 from classificar import (CATS, TEMA_FRASE, bairro_de, categoria, chave, desfecho, resultado_veto, tema, via_de, votos)
 from fontes.base import sem_acento
 
-SISTEMAS = {"siscam": "SISCAM", "sapl": "SAPL"}
+SISTEMAS = {"siscam": "SISCAM", "siscam2": "SISCAM", "sapl": "SAPL"}
+#: caminho do documento no sistema da câmara; o site acrescenta o id no fim
+DOC_URL = {"sapl": "/materia/", "siscam2": "/Documentos/Details?id="}
 FAIXAS = [(15, "até 15 dias"), (30, "16 a 30 dias"), (60, "31 a 60 dias"), (10 ** 6, "mais de 60 dias")]
 
 
@@ -154,7 +156,7 @@ def montar(bruto, cfg):
         },
         "legislatura": {"ano": int(meta["inicio"][:4]), "inicio": meta["inicio"], "fim": meta["fim"], "encerrada": bool(meta.get("fechada"))},
         "atualizado": f"{config.para_br(meta['atualizado'][:10])} {meta['atualizado'][11:16]}",
-        "doc_url": cfg["url_base"] + ("/materia/" if cfg["sistema"] == "sapl" else "/Documentos/Documento/"),
+        "doc_url": cfg["url_base"] + DOC_URL.get(cfg["sistema"], "/Documentos/Documento/"),
         "total": {c: total.get(c, 0) for c in CATS},
         "meses": meses,
         "mensal": [mensal[c] for c in CATS],

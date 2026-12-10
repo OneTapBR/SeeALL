@@ -224,10 +224,6 @@ input[type=search] { min-width: min(260px, 80vw); }
   .duas { grid-template-columns: 1fr; }
   .tema-l { grid-template-columns: 8.5rem 1fr 3.2rem; gap: .6rem; }
 }
-@media (prefers-reduced-motion: reduce) {
-  .varredura { animation: none; }
-  .folha-corpo { animation: none; }
-}
 @media (max-width: 480px) { .ao-vivo { font-size: .72rem; max-width: 9.5rem; line-height: 1.2; } }
 .folha[hidden] { display: none; }
 
@@ -380,8 +376,8 @@ button.fato:hover { border-color: var(--c-cobranca); }
   .gastos b { font-size: 1rem; }
 }
 
-/* ---- v4: movimento ---- */
-@media (prefers-reduced-motion: no-preference) {
+/* ---- v4: movimento (sempre ligado, independente da preferência do sistema) ---- */
+@media all {
   /* entrada ao rolar */
   .revela { opacity: 0; transform: translateY(18px); }
   .revela.visto { opacity: 1; transform: none;

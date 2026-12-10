@@ -22,8 +22,8 @@
   const pl = (n, um, varios) => `${fmt(n)} ${n === 1 ? um : varios}`;
   const titulo = s => s.toLowerCase().replace(/(^|\s|-)(\p{L})/gu, (m, a, b) => a + b.toUpperCase()).replace(/\b(Da|De|Do|Dos|Das|E)\b/g, w => w.toLowerCase());
 
-  /* animações de entrada: só com JS ativo e se a pessoa não pediu menos movimento */
-  const semMovimento = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  /* animações de entrada: só com JS ativo (sempre ligadas, independente da preferência do sistema) */
+  const semMovimento = false;
   const RX_INTEIRO = /^\d{1,3}(\.\d{3})*%?$/;
   function contar(raiz) {
     raiz.querySelectorAll(".n, .votos-num strong, .rep-n, .trio b, .qt, .prefeito .nums b").forEach(el => {
@@ -298,7 +298,7 @@
       n.textContent = reais(fm.total * (a - ini) / (fim - ini));
     };
     tique();
-    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) setInterval(tique, 90);
+    setInterval(tique, 90);
     el.addEventListener("click", () => location.hash = "#/folha");
   }
 
